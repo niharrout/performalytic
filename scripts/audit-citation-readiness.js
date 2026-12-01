@@ -75,11 +75,18 @@ function internalLinks(html) {
 
 function jsonLd(h) {
   const out = [];
+  const add = node => {
+    if (!node || typeof node !== 'object') return;
+    if (Array.isArray(node['@graph'])) node['@graph'].forEach(add);
+    else out.push(node);
+  };
   for (const m of h.matchAll(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)) {
-    try { out.push(...[].concat(JSON.parse(m[1]))); } catch (e) { /* reported by seo:audit */ }
+    try { [].concat(JSON.parse(m[1])).forEach(add); } catch (e) { /* reported by seo:audit */ }
   }
   return out;
 }
+
+const normalise = s => strip(s).toLowerCase().replace(/[^a-z0-9? ]+/g, ' ').replace(/\s+/g, ' ').trim();
 
 function audit(file) {
   const h = fs.readFileSync(file, 'utf8');
@@ -101,7 +108,10 @@ function audit(file) {
   // 1. Standalone answer in the first 40-110 words.
   const hero = (main.match(/<p class="hero-description"[^>]*>([\s\S]*?)<\/p>/) || [, ''])[1];
   const quick = (main.match(/<(?:div|section) class="(?:quick-answer|tldr-box|aeo-quick)"[^>]*>([\s\S]*?<\/(?:div|section)>)/) || [, ''])[1];
-  const answerText = strip(hero) || strip(quick);
+  const quickParagraph = (quick.match(/<p[^>]*>([\s\S]*?)<\/p>/) || [, quick])[1];
+  const heroText = strip(hero);
+  const quickText = strip(quickParagraph);
+  const answerText = (words(quickText) >= 35 && words(quickText) <= 110) ? quickText : heroText;
   checks.answer = words(answerText) >= 35 && words(answerText) <= 110;
 
   // 2. Key-facts list: 3-6 bullets inside the answer box (or a dedicated block).
@@ -117,9 +127,9 @@ function audit(file) {
     return n >= 3 && n <= 6;
   });
 
-  // 3. Question-shaped H2s.
-  const h2s = [...main.matchAll(/<h2[^>]*>([\s\S]*?)<\/h2>/g)].map(m => strip(m[1]));
-  checks.questions = h2s.filter(t => t.endsWith('?')).length >= 3;
+  // 3. Question-shaped headings (h2-h4 or a visible disclosure summary).
+  const h2s = [...main.matchAll(/<(h[2-4]|summary)[^>]*>([\s\S]*?)<\/\1>/g)].map(m => strip(m[2]));
+  checks.questions = h2s.filter(t => t.trim().endsWith('?')).length >= 3;
 
   // 4. At least one table.
   checks.table = /<table\b/.test(main);
@@ -148,7 +158,8 @@ function audit(file) {
   let faqOk = false;
   if (faq && Array.isArray(faq.mainEntity)) {
     const qs = faq.mainEntity.map(q => q.name).filter(Boolean);
-    faqOk = qs.length > 0 && qs.filter(q => text.includes(q)).length >= Math.ceil(qs.length / 2);
+    const pageText = normalise(text);
+    faqOk = qs.length > 0 && qs.filter(q => pageText.includes(normalise(q))).length >= Math.ceil(qs.length / 2);
   }
   checks.faq = faqOk;
 

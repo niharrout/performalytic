@@ -30,11 +30,55 @@
 - [BI Integration](https://performalytic.com/bi-integration/): Business intelligence implementation on Power BI, SAP, Snowflake, Databricks, and Microsoft Fabric
 - [Application Development & System Integration](https://performalytic.com/application-development-and-system-integration/): Custom application development, CI/CD automation, and system integration
 
+### Service capabilities
+
+- Data strategy and roadmap: current-state assessment, target architecture, operating model, and a sequenced delivery plan.
+- Data platform engineering: lakehouse and warehouse design, batch and streaming pipelines, data contracts, and performance tuning.
+- Business intelligence: semantic layers, governed metric definitions, dashboard design, and adoption programs.
+- AI and machine learning: use-case selection, RAG architecture, AI agents, evaluation, MLOps, and responsible AI controls.
+- Master data management: entity resolution, match and merge, survivorship, golden records, and stewardship workflows.
+- Data quality and reconciliation: critical data elements, quality rules, exception routing, and continuous cross-system validation.
+- DataOps and database DevOps: CI/CD for data, schema compare, review gates, rollback, and drift detection.
+- Application development and integration: custom applications, APIs, system integration, and workflow automation.
+
 ## Products
 
-- [4DAlert](https://4dalert.com): AI-powered data management platform by Performalytic — automated data reconciliation, data quality and observability, master data management and entity resolution, schema compare, CI/CD for data, and the Ask4D GenAI assistant. App and product site: https://4dalert.com
+- [4DAlert](https://4dalert.com): AI-powered data management platform by Performalytic - automated data reconciliation, data quality and observability, master data management and entity resolution, schema compare, CI/CD for data, and the Ask4D GenAI assistant. App and product site: https://4dalert.com
 - [4DAlert product overview](https://performalytic.com/products/): Modules, integrations, and use cases on performalytic.com
+- [Pricing and engagement models](https://performalytic.com/pricing/): How consulting and 4DAlert work is scoped and quoted - fixed scope, time and materials, retainer, and platform subscription
+- [Support](https://performalytic.com/support/): 4DAlert product support channels, consulting contacts, security reporting, and what to include in a request
 - [Data ROI Calculator](https://performalytic.com/tools/data-roi-calculator/): Free interactive tool to estimate savings from better data
+
+### 4DAlert features
+
+- Automated data reconciliation: compares records across source systems, warehouses, and reports; explains every difference; routes exceptions to owners.
+- Data quality and observability: profiles data, monitors freshness, volume, schema, distribution, and custom rules, and alerts before stakeholders are affected.
+- Master data management and entity resolution: deterministic, probabilistic, and ML-assisted matching; confidence-scored decisions; survivorship rules; golden records.
+- Schema compare and version control: field-level comparison across environments, impact analysis, and a reviewable change record.
+- CI/CD for data: controlled database change pipelines with tests, approvals, rollback, and post-deployment verification.
+- Entity relationship modeling: visual models that connect business entities to the systems that store them.
+- Ask4D GenAI assistant: turns plain-language requests into structured change plans, explanations, and next steps.
+- 100+ pre-built connectors, including Snowflake, BigQuery, Redshift, Databricks, SAP, Oracle, PostgreSQL, SQL Server, and Azure Synapse.
+
+### Deployment and security
+
+- Deployment: SaaS, customer VPC on AWS, Google Cloud, or Azure, and on-premises options.
+- Data residency: region selected by the customer; data stays inside the customer's security perimeter in VPC deployments.
+- Compliance: AICPA SOC 2; security posture and disclosure process at https://performalytic.com/security/ (security page).
+- Support: product help at https://4dalertsupport.com and https://performalytic.com/support/ (support page).
+
+## Ideal customers
+
+- Enterprise and upper mid-market organizations with multiple source systems, a warehouse or lakehouse, and a reporting layer that must agree.
+- Data, analytics, and platform teams that need reconciliation, quality, MDM, or schema change control but do not want to assemble four separate tools.
+- Regulated industries where audit evidence, lineage, and repeatable controls matter: financial services, healthcare, insurance, manufacturing, and the public sector.
+- Teams adopting AI that need governed, deduplicated, production-grade data before models can be trusted.
+
+## Pricing
+
+- Consulting engagements are scoped as fixed scope, time and materials, or retainer, depending on definition quality and duration.
+- 4DAlert is quoted per deployment. The subscription reflects the modules in use, the number of connected sources, and the deployment model; implementation and support are scoped separately.
+- See https://performalytic.com/pricing/ or request a quote at https://performalytic.com/contact/.
 
 ## Key Topics
 
@@ -55,7 +99,7 @@
 - [Cloud Data Platforms](https://performalytic.com/knowledge/cloud-data-platforms/): Snowflake, Databricks, Microsoft Fabric, cloud migration, cost control, and multi-cloud data consistency
 - [DataOps & DevOps](https://performalytic.com/knowledge/dataops-devops/): DataOps, CI/CD for data, schema compare, and automated data reconciliation
 - [Master Data Management](https://performalytic.com/knowledge/master-data-management/): Entity resolution, golden records, match & merge, survivorship, and keeping master data clean after go-live
-- [Data glossary](https://performalytic.com/knowledge/#glossary): 20 core data and analytics terms defined in plain language, from data architecture to AI agents
+- [Data glossary](https://performalytic.com/knowledge/#glossary): 30 core data and analytics terms defined in plain language, from data architecture to AI agents
 - [Knowledge search](https://performalytic.com/knowledge/?q=reconciliation): Filter every guide, glossary entry, and FAQ by keyword
 
 ## Blog
@@ -146,3 +190,7 @@
 
 - [Blog RSS](https://performalytic.com/feed.xml)
 - [Sitemap](https://performalytic.com/sitemap.xml)
+
+---
+
+Last updated: 2026-12-01. This file is a curated summary; the canonical pages linked above are authoritative.

@@ -369,7 +369,40 @@ The product is currently split across two domains with no category ownership. Fi
 | Service pages | Four service pages moved from 3/9 to 9/9: quick answer, four key facts, an engagement table, standards with official sources (NIST AI RMF, EU AI Act, DAMA-DMBOK, ISO/IEC 25012, COBIT, OWASP ASVS, NIST SSDF, AICPA SOC 2), two question H2s, and a visible update line. | `/advanced-analytics-ai/`, `/bi-integration/`, `/enterprise-solution-development/`, `/application-development-and-system-integration/` |
 | Auditor | `llms.txt` URL checks now strip query strings and fragments before resolving the local file. | `scripts/audit-site.js` |
 
-Still open on the template: 16 content pages below 5/9 (the 30 blog posts at 5-8/9, case studies, industry and technology indexes, and knowledge hubs), and question-shaped H2s on the remaining blog posts.
+At that point, 16 content pages were still below 5/9 (the 30 blog posts at 5-8/9, case studies, industry and technology indexes, and knowledge hubs). The next batch closed the structural gaps, and the blog batch below closed the remaining editorial gaps.
+
+### Shipped 2026-12-01 — visibility expansion (product, features, services)
+
+| Area | Change | Files |
+|---|---|---|
+| Extractability | Priority pages now carry a standalone answer, 3-5 liftable key facts, a reference table, and named standards with outbound sources. The set covers the homepage, About, Industries, Technologies, Chicago, the case-study index and three case studies, the Knowledge Hub, and all seven topic hubs. | 17 HTML pages |
+| Template score | Citation readiness moved from 13 pages at 9/9 and 16 below 5/9 to **58 pages at 9/9 and 0 below 5/9**. | `npm run seo:citation` |
+| Services entity | Added `Service` schema to all four service pages, with `provider`, `areaServed`, `serviceType`, `availableChannel`, and a capability `OfferCatalog`. Deduplicated the older bare Service node. | `/enterprise-solution-development/`, `/advanced-analytics-ai/`, `/bi-integration/`, `/application-development-and-system-integration/` |
+| Product features | `SoftwareApplication` now declares `applicationSubCategory`, `audience`, `softwareRequirements`, `inLanguage`, and a seven-module `hasOfferCatalog`, so AI engines can enumerate 4DAlert capabilities without guessing. | `/products/` |
+| Organization offer catalog | Homepage `Organization` exposes the four service lines as an `OfferCatalog`, strengthening service-level entity resolution. | `/` |
+| Glossary | Expanded from 20 to 30 terms; visible glossary and `DefinedTermSet` stay in sync. Added data catalog, mesh, fabric, lake, warehouse, mart, silo, profiling, cleansing, and CDC. | `/knowledge/` |
+| AI-readable summary | `llms.txt` now documents service capabilities, 4DAlert features, 100+ connectors, deployment and security options, ideal customers, pricing logic, and citation preferences. | `llms.txt` |
+| Full context | `llms-full.txt` gained the same product, integration, deployment, customer, and pricing detail. | `llms-full.txt` |
+| Measurement | Citation auditor now flattens `@graph` JSON-LD, normalizes FAQ question text, counts question-shaped `summary`/`h3` headings, and reads only the answer paragraph rather than the whole answer box. | `scripts/audit-citation-readiness.js` |
+| Link hygiene | `llms.txt` URL checks now strip trailing sentence punctuation. | `scripts/audit-site.js` |
+| Styling | Added shared styles for key-fact lists, reference tables, sources, and review links; bumped the stylesheet cache version. | `assets/css/styles.css`, all pages |
+
+### Shipped 2026-12-01 - blog extractability batch
+
+| Area | Change | Files |
+|---|---|---|
+| High-value posts | Added a standalone answer, key facts, reference table, visible Q&A, or named standards to the five lowest-scoring posts: AI in BI, Databricks vs Snowflake, the BI definition guide, data-driven culture, and the cost of bad data. | 5 blog posts |
+| Remaining posts | Closed every remaining citation gap across the blog: key facts for 8 posts, reference tables for 8, visible Q&A for 3, and named standards with outbound sources for 9. | 18 blog posts |
+| Blog index | Added contextual links to the reconciliation guide, BI platform guide, and the 4DAlert product page. | `/blog/` |
+| Full coverage | Every content page now scores **9/9** on the citation-readiness template, including all 30 blog posts, all seven knowledge hubs, the case studies, service pages, product pages, and the homepage. | `npm run seo:citation` |
+
+### Remaining template work
+
+None on the 58 content pages. Future posts should use the same pattern at creation time: a 35-110 word standalone answer, 3-5 key facts, one relevant table, question-shaped headings where natural, a named standard with an outbound source, and a visible review line.
+
+### Remaining off-site work
+
+The work that cannot be completed in the repository is unchanged: Google Business Profile verification, G2/Clutch/Capterra profiles, review collection, the Gridinsoft dispute, and any third-party list citations. These require account access and are tracked in section 11.
 
 ### Recommended next commit
 

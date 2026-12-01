@@ -18,6 +18,12 @@ for (const file of walkHtml()) {
   if (!html.includes('href="/compare/"')) {
     html = html.replace(/(<a href="\/products\/">Products<\/a>)/, '$1<a href="/compare/">Compare 4DAlert</a>');
   }
+  if (!html.includes('href="/pricing/"')) {
+    html = html.replace(/(<a href="\/compare\/">Compare 4DAlert<\/a>)/, '$1<a href="/pricing/">Pricing</a>');
+  }
+  if (!html.includes('href="/support/"')) {
+    html = html.replace(/(<a href="\/pricing\/">Pricing<\/a>)/, '$1<a href="/support/">Support</a>');
+  }
   if (html !== before) { write(file, html); footerPatched++; }
 }
 console.log('footer links added to', footerPatched, 'pages');

@@ -1,0 +1,1732 @@
+{
+  "generated": "2026-12-01",
+  "targets": [
+    {
+      "url": "/blog/data-reconciliation-guide/",
+      "label": "What is data reconciliation?"
+    },
+    {
+      "url": "/blog/data-quality-framework/",
+      "label": "What is a data quality framework?"
+    },
+    {
+      "url": "/blog/choose-right-analytics-platform/",
+      "label": "How do you choose a BI platform?"
+    },
+    {
+      "url": "/blog/what-is-master-data-management/",
+      "label": "What is master data management?"
+    },
+    {
+      "url": "/blog/enterprise-rag-architecture/",
+      "label": "What is enterprise RAG architecture?"
+    },
+    {
+      "url": "/products/",
+      "label": "How long does MDM take? / build vs buy"
+    },
+    {
+      "url": "/compare/",
+      "label": "4DAlert alternatives / comparisons"
+    }
+  ],
+  "pages": [
+    {
+      "url": "/about/",
+      "score": 9,
+      "checks": {
+        "answer": true,
+        "facts": true,
+        "questions": true,
+        "table": true,
+        "standards": true,
+        "author": true,
+        "links": true,
+        "faq": true,
+        "review": true
+      }
+    },
+    {
+      "url": "/advanced-analytics-ai/",
+      "score": 9,
+      "checks": {
+        "answer": true,
+        "facts": true,
+        "questions": true,
+        "table": true,
+        "standards": true,
+        "author": true,
+        "links": true,
+        "faq": true,
+        "review": true
+      }
+    },
+    {
+      "url": "/application-development-and-system-integration/",
+      "score": 9,
+      "checks": {
+        "answer": true,
+        "facts": true,
+        "questions": true,
+        "table": true,
+        "standards": true,
+        "author": true,
+        "links": true,
+        "faq": true,
+        "review": true
+      }
+    },
+    {
+      "url": "/bi-integration/",
+      "score": 9,
+      "checks": {
+        "answer": true,
+        "facts": true,
+        "questions": true,
+        "table": true,
+        "standards": true,
+        "author": true,
+        "links": true,
+        "faq": true,
+        "review": true
+      }
+    },
+    {
+      "url": "/blog/4dalert-vs-legacy-mdm/",
+      "score": 9,
+      "checks": {
+        "answer": true,
+        "facts": true,
+        "questions": true,
+        "table": true,
+        "standards": true,
+        "author": true,
+        "links": true,
+        "faq": true,
+        "review": true
+      }
+    },
+    {
+      "url": "/blog/agentic-ai-database-devops/",
+      "score": 9,
+      "checks": {
+        "answer": true,
+        "facts": true,
+        "questions": true,
+        "table": true,
+        "standards": true,
+        "author": true,
+        "links": true,
+        "faq": true,
+        "review": true
+      }
+    },
+    {
+      "url": "/blog/ai-agents-enterprise/",
+      "score": 9,
+      "checks": {
+        "answer": true,
+        "facts": true,
+        "questions": true,
+        "table": true,
+        "standards": true,
+        "author": true,
+        "links": true,
+        "faq": true,
+        "review": true
+      }
+    },
+    {
+      "url": "/blog/ai-business-intelligence/",
+      "score": 9,
+      "checks": {
+        "answer": true,
+        "facts": true,
+        "questions": true,
+        "table": true,
+        "standards": true,
+        "author": true,
+        "links": true,
+        "faq": true,
+        "review": true
+      }
+    },
+    {
+      "url": "/blog/ai-changing-data-quality/",
+      "score": 9,
+      "checks": {
+        "answer": true,
+        "facts": true,
+        "questions": true,
+        "table": true,
+        "standards": true,
+        "author": true,
+        "links": true,
+        "faq": true,
+        "review": true
+      }
+    },
+    {
+      "url": "/blog/ai-master-data-management/",
+      "score": 9,
+      "checks": {
+        "answer": true,
+        "facts": true,
+        "questions": true,
+        "table": true,
+        "standards": true,
+        "author": true,
+        "links": true,
+        "faq": true,
+        "review": true
+      }
+    },
+    {
+      "url": "/blog/automated-data-reconciliation/",
+      "score": 9,
+      "checks": {
+        "answer": true,
+        "facts": true,
+        "questions": true,
+        "table": true,
+        "standards": true,
+        "author": true,
+        "links": true,
+        "faq": true,
+        "review": true
+      }
+    },
+    {
+      "url": "/blog/build-data-driven-culture/",
+      "score": 9,
+      "checks": {
+        "answer": true,
+        "facts": true,
+        "questions": true,
+        "table": true,
+        "standards": true,
+        "author": true,
+        "links": true,
+        "faq": true,
+        "review": true
+      }
+    },
+    {
+      "url": "/blog/choose-right-analytics-platform/",
+      "score": 9,
+      "checks": {
+        "answer": true,
+        "facts": true,
+        "questions": true,
+        "table": true,
+        "standards": true,
+        "author": true,
+        "links": true,
+        "faq": true,
+        "review": true
+      }
+    },
+    {
+      "url": "/blog/cross-cloud-data-reconciliation/",
+      "score": 9,
+      "checks": {
+        "answer": true,
+        "facts": true,
+        "questions": true,
+        "table": true,
+        "standards": true,
+        "author": true,
+        "links": true,
+        "faq": true,
+        "review": true
+      }
+    },
+    {
+      "url": "/blog/data-driven-decision-making/",
+      "score": 9,
+      "checks": {
+        "answer": true,
+        "facts": true,
+        "questions": true,
+        "table": true,
+        "standards": true,
+        "author": true,
+        "links": true,
+        "faq": true,
+        "review": true
+      }
+    },
+    {
+      "url": "/blog/data-modeling-crisis/",
+      "score": 9,
+      "checks": {
+        "answer": true,
+        "facts": true,
+        "questions": true,
+        "table": true,
+        "standards": true,
+        "author": true,
+        "links": true,
+        "faq": true,
+        "review": true
+      }
+    },
+    {
+      "url": "/blog/data-quality-framework/",
+      "score": 9,
+      "checks": {
+        "answer": true,
+        "facts": true,
+        "questions": true,
+        "table": true,
+        "standards": true,
+        "author": true,
+        "links": true,
+        "faq": true,
+        "review": true
+      }
+    },
+    {
+      "url": "/blog/data-reconciliation-guide/",
+      "score": 9,
+      "checks": {
+        "answer": true,
+        "facts": true,
+        "questions": true,
+        "table": true,
+        "standards": true,
+        "author": true,
+        "links": true,
+        "faq": true,
+        "review": true
+      }
+    },
+    {
+      "url": "/blog/database-change-management/",
+      "score": 9,
+      "checks": {
+        "answer": true,
+        "facts": true,
+        "questions": true,
+        "table": true,
+        "standards": true,
+        "author": true,
+        "links": true,
+        "faq": true,
+        "review": true
+      }
+    },
+    {
+      "url": "/blog/database-ci-cd-pipeline/",
+      "score": 9,
+      "checks": {
+        "answer": true,
+        "facts": true,
+        "questions": true,
+        "table": true,
+        "standards": true,
+        "author": true,
+        "links": true,
+        "faq": true,
+        "review": true
+      }
+    },
+    {
+      "url": "/blog/databricks-vs-snowflake/",
+      "score": 9,
+      "checks": {
+        "answer": true,
+        "facts": true,
+        "questions": true,
+        "table": true,
+        "standards": true,
+        "author": true,
+        "links": true,
+        "faq": true,
+        "review": true
+      }
+    },
+    {
+      "url": "/blog/devops-best-practices/",
+      "score": 9,
+      "checks": {
+        "answer": true,
+        "facts": true,
+        "questions": true,
+        "table": true,
+        "standards": true,
+        "author": true,
+        "links": true,
+        "faq": true,
+        "review": true
+      }
+    },
+    {
+      "url": "/blog/enterprise-rag-architecture/",
+      "score": 9,
+      "checks": {
+        "answer": true,
+        "facts": true,
+        "questions": true,
+        "table": true,
+        "standards": true,
+        "author": true,
+        "links": true,
+        "faq": true,
+        "review": true
+      }
+    },
+    {
+      "url": "/blog/entity-resolution-ai/",
+      "score": 9,
+      "checks": {
+        "answer": true,
+        "facts": true,
+        "questions": true,
+        "table": true,
+        "standards": true,
+        "author": true,
+        "links": true,
+        "faq": true,
+        "review": true
+      }
+    },
+    {
+      "url": "/blog/future-of-automated-data-reconciliation/",
+      "score": 9,
+      "checks": {
+        "answer": true,
+        "facts": true,
+        "questions": true,
+        "table": true,
+        "standards": true,
+        "author": true,
+        "links": true,
+        "faq": true,
+        "review": true
+      }
+    },
+    {
+      "url": "/blog/",
+      "score": 9,
+      "checks": {
+        "answer": true,
+        "facts": true,
+        "questions": true,
+        "table": true,
+        "standards": true,
+        "author": true,
+        "links": true,
+        "faq": true,
+        "review": true
+      }
+    },
+    {
+      "url": "/blog/mdm-ai-era/",
+      "score": 9,
+      "checks": {
+        "answer": true,
+        "facts": true,
+        "questions": true,
+        "table": true,
+        "standards": true,
+        "author": true,
+        "links": true,
+        "faq": true,
+        "review": true
+      }
+    },
+    {
+      "url": "/blog/mdm-implementation-patterns/",
+      "score": 9,
+      "checks": {
+        "answer": true,
+        "facts": true,
+        "questions": true,
+        "table": true,
+        "standards": true,
+        "author": true,
+        "links": true,
+        "faq": true,
+        "review": true
+      }
+    },
+    {
+      "url": "/blog/real-cost-of-bad-data/",
+      "score": 9,
+      "checks": {
+        "answer": true,
+        "facts": true,
+        "questions": true,
+        "table": true,
+        "standards": true,
+        "author": true,
+        "links": true,
+        "faq": true,
+        "review": true
+      }
+    },
+    {
+      "url": "/blog/responsible-ai-framework/",
+      "score": 9,
+      "checks": {
+        "answer": true,
+        "facts": true,
+        "questions": true,
+        "table": true,
+        "standards": true,
+        "author": true,
+        "links": true,
+        "faq": true,
+        "review": true
+      }
+    },
+    {
+      "url": "/blog/schema-compare-guide/",
+      "score": 9,
+      "checks": {
+        "answer": true,
+        "facts": true,
+        "questions": true,
+        "table": true,
+        "standards": true,
+        "author": true,
+        "links": true,
+        "faq": true,
+        "review": true
+      }
+    },
+    {
+      "url": "/blog/schema-compare-tools/",
+      "score": 9,
+      "checks": {
+        "answer": true,
+        "facts": true,
+        "questions": true,
+        "table": true,
+        "standards": true,
+        "author": true,
+        "links": true,
+        "faq": true,
+        "review": true
+      }
+    },
+    {
+      "url": "/blog/schema-drift/",
+      "score": 9,
+      "checks": {
+        "answer": true,
+        "facts": true,
+        "questions": true,
+        "table": true,
+        "standards": true,
+        "author": true,
+        "links": true,
+        "faq": true,
+        "review": true
+      }
+    },
+    {
+      "url": "/blog/schema-migration-best-practices/",
+      "score": 9,
+      "checks": {
+        "answer": true,
+        "facts": true,
+        "questions": true,
+        "table": true,
+        "standards": true,
+        "author": true,
+        "links": true,
+        "faq": true,
+        "review": true
+      }
+    },
+    {
+      "url": "/blog/signs-data-infrastructure-holding-back/",
+      "score": 9,
+      "checks": {
+        "answer": true,
+        "facts": true,
+        "questions": true,
+        "table": true,
+        "standards": true,
+        "author": true,
+        "links": true,
+        "faq": true,
+        "review": true
+      }
+    },
+    {
+      "url": "/blog/what-is-business-intelligence/",
+      "score": 9,
+      "checks": {
+        "answer": true,
+        "facts": true,
+        "questions": true,
+        "table": true,
+        "standards": true,
+        "author": true,
+        "links": true,
+        "faq": true,
+        "review": true
+      }
+    },
+    {
+      "url": "/blog/what-is-master-data-management/",
+      "score": 9,
+      "checks": {
+        "answer": true,
+        "facts": true,
+        "questions": true,
+        "table": true,
+        "standards": true,
+        "author": true,
+        "links": true,
+        "faq": true,
+        "review": true
+      }
+    },
+    {
+      "url": "/case-studies/financial-services-regulatory-reporting/",
+      "score": 9,
+      "checks": {
+        "answer": true,
+        "facts": true,
+        "questions": true,
+        "table": true,
+        "standards": true,
+        "author": true,
+        "links": true,
+        "faq": true,
+        "review": true
+      }
+    },
+    {
+      "url": "/case-studies/healthcare-dataops-automation/",
+      "score": 9,
+      "checks": {
+        "answer": true,
+        "facts": true,
+        "questions": true,
+        "table": true,
+        "standards": true,
+        "author": true,
+        "links": true,
+        "faq": true,
+        "review": true
+      }
+    },
+    {
+      "url": "/case-studies/",
+      "score": 9,
+      "checks": {
+        "answer": true,
+        "facts": true,
+        "questions": true,
+        "table": true,
+        "standards": true,
+        "author": true,
+        "links": true,
+        "faq": true,
+        "review": true
+      }
+    },
+    {
+      "url": "/case-studies/manufacturing-data-reconciliation/",
+      "score": 9,
+      "checks": {
+        "answer": true,
+        "facts": true,
+        "questions": true,
+        "table": true,
+        "standards": true,
+        "author": true,
+        "links": true,
+        "faq": true,
+        "review": true
+      }
+    },
+    {
+      "url": "/chicago/",
+      "score": 9,
+      "checks": {
+        "answer": true,
+        "facts": true,
+        "questions": true,
+        "table": true,
+        "standards": true,
+        "author": true,
+        "links": true,
+        "faq": true,
+        "review": true
+      }
+    },
+    {
+      "url": "/compare/",
+      "score": 9,
+      "checks": {
+        "answer": true,
+        "facts": true,
+        "questions": true,
+        "table": true,
+        "standards": true,
+        "author": true,
+        "links": true,
+        "faq": true,
+        "review": true
+      }
+    },
+    {
+      "url": "/enterprise-solution-development/",
+      "score": 9,
+      "checks": {
+        "answer": true,
+        "facts": true,
+        "questions": true,
+        "table": true,
+        "standards": true,
+        "author": true,
+        "links": true,
+        "faq": true,
+        "review": true
+      }
+    },
+    {
+      "url": "/",
+      "score": 9,
+      "checks": {
+        "answer": true,
+        "facts": true,
+        "questions": true,
+        "table": true,
+        "standards": true,
+        "author": true,
+        "links": true,
+        "faq": true,
+        "review": true
+      }
+    },
+    {
+      "url": "/industries/",
+      "score": 9,
+      "checks": {
+        "answer": true,
+        "facts": true,
+        "questions": true,
+        "table": true,
+        "standards": true,
+        "author": true,
+        "links": true,
+        "faq": true,
+        "review": true
+      }
+    },
+    {
+      "url": "/knowledge/ai-machine-learning/",
+      "score": 9,
+      "checks": {
+        "answer": true,
+        "facts": true,
+        "questions": true,
+        "table": true,
+        "standards": true,
+        "author": true,
+        "links": true,
+        "faq": true,
+        "review": true
+      }
+    },
+    {
+      "url": "/knowledge/business-intelligence-analytics/",
+      "score": 9,
+      "checks": {
+        "answer": true,
+        "facts": true,
+        "questions": true,
+        "table": true,
+        "standards": true,
+        "author": true,
+        "links": true,
+        "faq": true,
+        "review": true
+      }
+    },
+    {
+      "url": "/knowledge/cloud-data-platforms/",
+      "score": 9,
+      "checks": {
+        "answer": true,
+        "facts": true,
+        "questions": true,
+        "table": true,
+        "standards": true,
+        "author": true,
+        "links": true,
+        "faq": true,
+        "review": true
+      }
+    },
+    {
+      "url": "/knowledge/data-architecture-engineering/",
+      "score": 9,
+      "checks": {
+        "answer": true,
+        "facts": true,
+        "questions": true,
+        "table": true,
+        "standards": true,
+        "author": true,
+        "links": true,
+        "faq": true,
+        "review": true
+      }
+    },
+    {
+      "url": "/knowledge/data-governance-quality/",
+      "score": 9,
+      "checks": {
+        "answer": true,
+        "facts": true,
+        "questions": true,
+        "table": true,
+        "standards": true,
+        "author": true,
+        "links": true,
+        "faq": true,
+        "review": true
+      }
+    },
+    {
+      "url": "/knowledge/dataops-devops/",
+      "score": 9,
+      "checks": {
+        "answer": true,
+        "facts": true,
+        "questions": true,
+        "table": true,
+        "standards": true,
+        "author": true,
+        "links": true,
+        "faq": true,
+        "review": true
+      }
+    },
+    {
+      "url": "/knowledge/",
+      "score": 9,
+      "checks": {
+        "answer": true,
+        "facts": true,
+        "questions": true,
+        "table": true,
+        "standards": true,
+        "author": true,
+        "links": true,
+        "faq": true,
+        "review": true
+      }
+    },
+    {
+      "url": "/knowledge/master-data-management/",
+      "score": 9,
+      "checks": {
+        "answer": true,
+        "facts": true,
+        "questions": true,
+        "table": true,
+        "standards": true,
+        "author": true,
+        "links": true,
+        "faq": true,
+        "review": true
+      }
+    },
+    {
+      "url": "/pricing/",
+      "score": 9,
+      "checks": {
+        "answer": true,
+        "facts": true,
+        "questions": true,
+        "table": true,
+        "standards": true,
+        "author": true,
+        "links": true,
+        "faq": true,
+        "review": true
+      }
+    },
+    {
+      "url": "/products/",
+      "score": 9,
+      "checks": {
+        "answer": true,
+        "facts": true,
+        "questions": true,
+        "table": true,
+        "standards": true,
+        "author": true,
+        "links": true,
+        "faq": true,
+        "review": true
+      }
+    },
+    {
+      "url": "/support/",
+      "score": 9,
+      "checks": {
+        "answer": true,
+        "facts": true,
+        "questions": true,
+        "table": true,
+        "standards": true,
+        "author": true,
+        "links": true,
+        "faq": true,
+        "review": true
+      }
+    },
+    {
+      "url": "/technologies/",
+      "score": 9,
+      "checks": {
+        "answer": true,
+        "facts": true,
+        "questions": true,
+        "table": true,
+        "standards": true,
+        "author": true,
+        "links": true,
+        "faq": true,
+        "review": true
+      }
+    }
+  ],
+  "inbound": {
+    "/contact/": [
+      "/about/",
+      "/advanced-analytics-ai/",
+      "/application-development-and-system-integration/",
+      "/authors/david-kim/",
+      "/authors/emma-wilson/",
+      "/authors/james-carter/",
+      "/authors/priya-nair/",
+      "/authors/sarah-mitchell/",
+      "/bi-integration/",
+      "/blog/4dalert-vs-legacy-mdm/",
+      "/blog/agentic-ai-database-devops/",
+      "/blog/ai-agents-enterprise/",
+      "/blog/ai-business-intelligence/",
+      "/blog/ai-changing-data-quality/",
+      "/blog/ai-master-data-management/",
+      "/blog/automated-data-reconciliation/",
+      "/blog/build-data-driven-culture/",
+      "/blog/choose-right-analytics-platform/",
+      "/blog/cross-cloud-data-reconciliation/",
+      "/blog/data-driven-decision-making/",
+      "/blog/data-modeling-crisis/",
+      "/blog/data-quality-framework/",
+      "/blog/data-reconciliation-guide/",
+      "/blog/database-change-management/",
+      "/blog/database-ci-cd-pipeline/",
+      "/blog/databricks-vs-snowflake/",
+      "/blog/devops-best-practices/",
+      "/blog/enterprise-rag-architecture/",
+      "/blog/entity-resolution-ai/",
+      "/blog/future-of-automated-data-reconciliation/",
+      "/blog/mdm-ai-era/",
+      "/blog/mdm-implementation-patterns/",
+      "/blog/real-cost-of-bad-data/",
+      "/blog/responsible-ai-framework/",
+      "/blog/schema-compare-guide/",
+      "/blog/schema-compare-tools/",
+      "/blog/schema-drift/",
+      "/blog/schema-migration-best-practices/",
+      "/blog/signs-data-infrastructure-holding-back/",
+      "/blog/what-is-business-intelligence/",
+      "/blog/what-is-master-data-management/",
+      "/case-studies/financial-services-regulatory-reporting/",
+      "/case-studies/healthcare-dataops-automation/",
+      "/case-studies/",
+      "/case-studies/manufacturing-data-reconciliation/",
+      "/chicago/",
+      "/compare/",
+      "/cookie-policy/",
+      "/editorial-policy/",
+      "/enterprise-solution-development/",
+      "/faq/",
+      "/",
+      "/industries/",
+      "/knowledge/ai-machine-learning/",
+      "/knowledge/business-intelligence-analytics/",
+      "/knowledge/cloud-data-platforms/",
+      "/knowledge/data-architecture-engineering/",
+      "/knowledge/data-governance-quality/",
+      "/knowledge/dataops-devops/",
+      "/knowledge/",
+      "/knowledge/master-data-management/",
+      "/pricing/",
+      "/products/",
+      "/security/",
+      "/support/",
+      "/technologies/",
+      "/testimonials/",
+      "/tools/data-roi-calculator/",
+      "/tools/",
+      "/_case-studies/",
+      "/_partners/"
+    ],
+    "/editorial-policy/": [
+      "/about/",
+      "/advanced-analytics-ai/",
+      "/application-development-and-system-integration/",
+      "/bi-integration/",
+      "/blog/ai-business-intelligence/",
+      "/blog/build-data-driven-culture/",
+      "/blog/databricks-vs-snowflake/",
+      "/blog/",
+      "/blog/real-cost-of-bad-data/",
+      "/blog/what-is-business-intelligence/",
+      "/case-studies/financial-services-regulatory-reporting/",
+      "/case-studies/healthcare-dataops-automation/",
+      "/case-studies/",
+      "/case-studies/manufacturing-data-reconciliation/",
+      "/chicago/",
+      "/enterprise-solution-development/",
+      "/",
+      "/industries/",
+      "/knowledge/ai-machine-learning/",
+      "/knowledge/business-intelligence-analytics/",
+      "/knowledge/cloud-data-platforms/",
+      "/knowledge/data-architecture-engineering/",
+      "/knowledge/data-governance-quality/",
+      "/knowledge/dataops-devops/",
+      "/knowledge/",
+      "/knowledge/master-data-management/",
+      "/technologies/"
+    ],
+    "/products/": [
+      "/about/",
+      "/advanced-analytics-ai/",
+      "/application-development-and-system-integration/",
+      "/bi-integration/",
+      "/blog/4dalert-vs-legacy-mdm/",
+      "/blog/ai-agents-enterprise/",
+      "/blog/ai-business-intelligence/",
+      "/blog/ai-changing-data-quality/",
+      "/blog/ai-master-data-management/",
+      "/blog/automated-data-reconciliation/",
+      "/blog/build-data-driven-culture/",
+      "/blog/choose-right-analytics-platform/",
+      "/blog/cross-cloud-data-reconciliation/",
+      "/blog/data-driven-decision-making/",
+      "/blog/data-modeling-crisis/",
+      "/blog/data-quality-framework/",
+      "/blog/database-ci-cd-pipeline/",
+      "/blog/databricks-vs-snowflake/",
+      "/blog/devops-best-practices/",
+      "/blog/enterprise-rag-architecture/",
+      "/blog/entity-resolution-ai/",
+      "/blog/future-of-automated-data-reconciliation/",
+      "/blog/",
+      "/blog/mdm-ai-era/",
+      "/blog/mdm-implementation-patterns/",
+      "/blog/real-cost-of-bad-data/",
+      "/blog/schema-compare-guide/",
+      "/blog/signs-data-infrastructure-holding-back/",
+      "/blog/what-is-business-intelligence/",
+      "/blog/what-is-master-data-management/",
+      "/careers/",
+      "/case-studies/financial-services-regulatory-reporting/",
+      "/case-studies/",
+      "/case-studies/manufacturing-data-reconciliation/",
+      "/chicago/",
+      "/compare/",
+      "/contact/",
+      "/enterprise-solution-development/",
+      "/faq/",
+      "/",
+      "/industries/",
+      "/knowledge/ai-machine-learning/",
+      "/knowledge/business-intelligence-analytics/",
+      "/knowledge/cloud-data-platforms/",
+      "/knowledge/data-architecture-engineering/",
+      "/knowledge/data-governance-quality/",
+      "/knowledge/dataops-devops/",
+      "/knowledge/",
+      "/knowledge/master-data-management/",
+      "/pricing/",
+      "/security/",
+      "/support/",
+      "/technologies/",
+      "/testimonials/",
+      "/tools/",
+      "/_case-studies/"
+    ],
+    "/testimonials/": [
+      "/about/"
+    ],
+    "/blog/ai-business-intelligence/": [
+      "/advanced-analytics-ai/",
+      "/application-development-and-system-integration/",
+      "/authors/david-kim/",
+      "/bi-integration/",
+      "/blog/choose-right-analytics-platform/",
+      "/blog/enterprise-rag-architecture/",
+      "/blog/",
+      "/blog/what-is-business-intelligence/",
+      "/knowledge/ai-machine-learning/",
+      "/knowledge/business-intelligence-analytics/"
+    ],
+    "/blog/data-driven-decision-making/": [
+      "/advanced-analytics-ai/",
+      "/authors/james-carter/",
+      "/blog/ai-business-intelligence/",
+      "/blog/ai-changing-data-quality/",
+      "/blog/build-data-driven-culture/",
+      "/blog/data-modeling-crisis/",
+      "/blog/",
+      "/enterprise-solution-development/",
+      "/",
+      "/knowledge/business-intelligence-analytics/",
+      "/knowledge/"
+    ],
+    "/blog/build-data-driven-culture/": [
+      "/advanced-analytics-ai/",
+      "/application-development-and-system-integration/",
+      "/authors/emma-wilson/",
+      "/bi-integration/",
+      "/blog/data-driven-decision-making/",
+      "/blog/",
+      "/blog/signs-data-infrastructure-holding-back/",
+      "/enterprise-solution-development/",
+      "/knowledge/business-intelligence-analytics/"
+    ],
+    "/blog/enterprise-rag-architecture/": [
+      "/advanced-analytics-ai/",
+      "/authors/sarah-mitchell/",
+      "/blog/ai-agents-enterprise/",
+      "/blog/ai-master-data-management/",
+      "/blog/entity-resolution-ai/",
+      "/blog/",
+      "/blog/responsible-ai-framework/",
+      "/",
+      "/knowledge/ai-machine-learning/",
+      "/knowledge/"
+    ],
+    "/blog/ai-agents-enterprise/": [
+      "/advanced-analytics-ai/",
+      "/authors/david-kim/",
+      "/blog/agentic-ai-database-devops/",
+      "/blog/database-ci-cd-pipeline/",
+      "/blog/enterprise-rag-architecture/",
+      "/blog/",
+      "/blog/responsible-ai-framework/",
+      "/knowledge/ai-machine-learning/",
+      "/knowledge/"
+    ],
+    "/blog/responsible-ai-framework/": [
+      "/advanced-analytics-ai/",
+      "/authors/sarah-mitchell/",
+      "/blog/ai-agents-enterprise/",
+      "/blog/enterprise-rag-architecture/",
+      "/blog/",
+      "/knowledge/ai-machine-learning/",
+      "/knowledge/data-governance-quality/",
+      "/knowledge/"
+    ],
+    "/faq/": [
+      "/advanced-analytics-ai/",
+      "/application-development-and-system-integration/",
+      "/bi-integration/",
+      "/enterprise-solution-development/",
+      "/"
+    ],
+    "/blog/devops-best-practices/": [
+      "/application-development-and-system-integration/",
+      "/authors/james-carter/",
+      "/bi-integration/",
+      "/blog/data-quality-framework/",
+      "/blog/database-ci-cd-pipeline/",
+      "/blog/",
+      "/blog/schema-compare-guide/",
+      "/enterprise-solution-development/",
+      "/knowledge/dataops-devops/",
+      "/knowledge/"
+    ],
+    "/blog/database-ci-cd-pipeline/": [
+      "/application-development-and-system-integration/",
+      "/authors/james-carter/",
+      "/blog/agentic-ai-database-devops/",
+      "/blog/database-change-management/",
+      "/blog/devops-best-practices/",
+      "/blog/",
+      "/blog/schema-compare-guide/",
+      "/blog/schema-compare-tools/",
+      "/blog/schema-drift/",
+      "/blog/schema-migration-best-practices/",
+      "/case-studies/healthcare-dataops-automation/",
+      "/knowledge/dataops-devops/",
+      "/knowledge/"
+    ],
+    "/blog/schema-compare-guide/": [
+      "/application-development-and-system-integration/",
+      "/authors/sarah-mitchell/",
+      "/blog/data-quality-framework/",
+      "/blog/database-ci-cd-pipeline/",
+      "/blog/devops-best-practices/",
+      "/blog/",
+      "/blog/schema-compare-tools/",
+      "/blog/schema-drift/",
+      "/blog/schema-migration-best-practices/",
+      "/case-studies/healthcare-dataops-automation/",
+      "/knowledge/dataops-devops/"
+    ],
+    "/case-studies/": [
+      "/application-development-and-system-integration/",
+      "/case-studies/financial-services-regulatory-reporting/",
+      "/case-studies/healthcare-dataops-automation/",
+      "/case-studies/manufacturing-data-reconciliation/",
+      "/chicago/",
+      "/compare/",
+      "/enterprise-solution-development/",
+      "/products/"
+    ],
+    "/blog/agentic-ai-database-devops/": [
+      "/authors/david-kim/",
+      "/blog/ai-agents-enterprise/",
+      "/blog/database-ci-cd-pipeline/",
+      "/blog/devops-best-practices/",
+      "/blog/",
+      "/knowledge/dataops-devops/",
+      "/knowledge/"
+    ],
+    "/blog/ai-master-data-management/": [
+      "/authors/david-kim/",
+      "/blog/4dalert-vs-legacy-mdm/",
+      "/blog/entity-resolution-ai/",
+      "/blog/",
+      "/blog/mdm-ai-era/",
+      "/blog/what-is-master-data-management/",
+      "/knowledge/ai-machine-learning/",
+      "/knowledge/",
+      "/knowledge/master-data-management/",
+      "/products/"
+    ],
+    "/blog/choose-right-analytics-platform/": [
+      "/authors/david-kim/",
+      "/bi-integration/",
+      "/blog/ai-business-intelligence/",
+      "/blog/databricks-vs-snowflake/",
+      "/blog/",
+      "/blog/what-is-business-intelligence/",
+      "/knowledge/business-intelligence-analytics/",
+      "/knowledge/cloud-data-platforms/",
+      "/knowledge/"
+    ],
+    "/blog/mdm-ai-era/": [
+      "/authors/david-kim/",
+      "/blog/4dalert-vs-legacy-mdm/",
+      "/blog/ai-master-data-management/",
+      "/blog/entity-resolution-ai/",
+      "/blog/",
+      "/blog/mdm-implementation-patterns/",
+      "/blog/what-is-master-data-management/",
+      "/knowledge/data-architecture-engineering/",
+      "/knowledge/data-governance-quality/",
+      "/knowledge/",
+      "/knowledge/master-data-management/"
+    ],
+    "/blog/data-quality-framework/": [
+      "/authors/emma-wilson/",
+      "/blog/ai-changing-data-quality/",
+      "/blog/ai-master-data-management/",
+      "/blog/data-driven-decision-making/",
+      "/blog/data-modeling-crisis/",
+      "/blog/data-reconciliation-guide/",
+      "/blog/entity-resolution-ai/",
+      "/blog/",
+      "/blog/mdm-implementation-patterns/",
+      "/blog/real-cost-of-bad-data/",
+      "/blog/signs-data-infrastructure-holding-back/",
+      "/knowledge/business-intelligence-analytics/",
+      "/knowledge/data-governance-quality/",
+      "/knowledge/"
+    ],
+    "/blog/future-of-automated-data-reconciliation/": [
+      "/authors/emma-wilson/",
+      "/blog/automated-data-reconciliation/",
+      "/blog/cross-cloud-data-reconciliation/",
+      "/blog/",
+      "/knowledge/dataops-devops/"
+    ],
+    "/blog/ai-changing-data-quality/": [
+      "/authors/emma-wilson/",
+      "/blog/automated-data-reconciliation/",
+      "/blog/cross-cloud-data-reconciliation/",
+      "/blog/data-quality-framework/",
+      "/blog/data-reconciliation-guide/",
+      "/blog/future-of-automated-data-reconciliation/",
+      "/blog/",
+      "/blog/mdm-ai-era/",
+      "/blog/real-cost-of-bad-data/",
+      "/blog/responsible-ai-framework/",
+      "/knowledge/ai-machine-learning/",
+      "/knowledge/data-architecture-engineering/",
+      "/knowledge/data-governance-quality/",
+      "/knowledge/"
+    ],
+    "/authors/james-carter/": [
+      "/authors/",
+      "/blog/4dalert-vs-legacy-mdm/",
+      "/blog/automated-data-reconciliation/",
+      "/blog/data-driven-decision-making/",
+      "/blog/data-modeling-crisis/",
+      "/blog/data-reconciliation-guide/",
+      "/blog/database-ci-cd-pipeline/",
+      "/blog/databricks-vs-snowflake/",
+      "/blog/devops-best-practices/",
+      "/blog/",
+      "/blog/schema-drift/",
+      "/blog/schema-migration-best-practices/"
+    ],
+    "/authors/sarah-mitchell/": [
+      "/authors/",
+      "/blog/enterprise-rag-architecture/",
+      "/blog/entity-resolution-ai/",
+      "/blog/",
+      "/blog/mdm-implementation-patterns/",
+      "/blog/real-cost-of-bad-data/",
+      "/blog/responsible-ai-framework/",
+      "/blog/schema-compare-guide/",
+      "/blog/schema-compare-tools/"
+    ],
+    "/authors/david-kim/": [
+      "/authors/",
+      "/blog/agentic-ai-database-devops/",
+      "/blog/ai-agents-enterprise/",
+      "/blog/ai-business-intelligence/",
+      "/blog/ai-master-data-management/",
+      "/blog/choose-right-analytics-platform/",
+      "/blog/",
+      "/blog/mdm-ai-era/"
+    ],
+    "/authors/priya-nair/": [
+      "/authors/",
+      "/blog/cross-cloud-data-reconciliation/",
+      "/blog/database-change-management/",
+      "/blog/",
+      "/blog/signs-data-infrastructure-holding-back/",
+      "/blog/what-is-business-intelligence/",
+      "/blog/what-is-master-data-management/"
+    ],
+    "/authors/emma-wilson/": [
+      "/authors/",
+      "/blog/ai-changing-data-quality/",
+      "/blog/build-data-driven-culture/",
+      "/blog/data-quality-framework/",
+      "/blog/future-of-automated-data-reconciliation/",
+      "/blog/"
+    ],
+    "/blog/schema-migration-best-practices/": [
+      "/authors/james-carter/",
+      "/blog/database-change-management/",
+      "/blog/database-ci-cd-pipeline/",
+      "/blog/devops-best-practices/",
+      "/blog/",
+      "/case-studies/healthcare-dataops-automation/",
+      "/knowledge/dataops-devops/"
+    ],
+    "/blog/schema-drift/": [
+      "/authors/james-carter/",
+      "/blog/agentic-ai-database-devops/",
+      "/blog/database-change-management/",
+      "/blog/database-ci-cd-pipeline/",
+      "/blog/",
+      "/blog/schema-compare-guide/",
+      "/blog/schema-compare-tools/",
+      "/blog/schema-migration-best-practices/",
+      "/knowledge/dataops-devops/",
+      "/knowledge/"
+    ],
+    "/blog/4dalert-vs-legacy-mdm/": [
+      "/authors/james-carter/",
+      "/blog/ai-master-data-management/",
+      "/blog/",
+      "/blog/mdm-ai-era/",
+      "/blog/mdm-implementation-patterns/",
+      "/compare/",
+      "/knowledge/master-data-management/",
+      "/products/"
+    ],
+    "/blog/data-reconciliation-guide/": [
+      "/authors/james-carter/",
+      "/blog/ai-changing-data-quality/",
+      "/blog/automated-data-reconciliation/",
+      "/blog/cross-cloud-data-reconciliation/",
+      "/blog/data-modeling-crisis/",
+      "/blog/future-of-automated-data-reconciliation/",
+      "/blog/",
+      "/blog/real-cost-of-bad-data/",
+      "/case-studies/financial-services-regulatory-reporting/",
+      "/knowledge/dataops-devops/",
+      "/knowledge/"
+    ],
+    "/blog/data-modeling-crisis/": [
+      "/authors/james-carter/",
+      "/blog/",
+      "/blog/mdm-ai-era/",
+      "/blog/mdm-implementation-patterns/",
+      "/blog/schema-compare-guide/",
+      "/blog/signs-data-infrastructure-holding-back/",
+      "/knowledge/data-architecture-engineering/",
+      "/knowledge/data-governance-quality/",
+      "/knowledge/"
+    ],
+    "/blog/databricks-vs-snowflake/": [
+      "/authors/james-carter/",
+      "/bi-integration/",
+      "/blog/choose-right-analytics-platform/",
+      "/blog/",
+      "/blog/what-is-business-intelligence/",
+      "/knowledge/cloud-data-platforms/",
+      "/knowledge/"
+    ],
+    "/blog/automated-data-reconciliation/": [
+      "/authors/james-carter/",
+      "/blog/4dalert-vs-legacy-mdm/",
+      "/blog/cross-cloud-data-reconciliation/",
+      "/blog/data-modeling-crisis/",
+      "/blog/data-quality-framework/",
+      "/blog/data-reconciliation-guide/",
+      "/blog/database-ci-cd-pipeline/",
+      "/blog/future-of-automated-data-reconciliation/",
+      "/blog/",
+      "/blog/schema-compare-guide/",
+      "/case-studies/financial-services-regulatory-reporting/",
+      "/case-studies/",
+      "/case-studies/manufacturing-data-reconciliation/",
+      "/knowledge/data-architecture-engineering/",
+      "/knowledge/dataops-devops/",
+      "/knowledge/",
+      "/products/"
+    ],
+    "/blog/database-change-management/": [
+      "/authors/priya-nair/",
+      "/blog/database-ci-cd-pipeline/",
+      "/blog/devops-best-practices/",
+      "/blog/",
+      "/blog/schema-compare-guide/",
+      "/blog/schema-drift/",
+      "/blog/schema-migration-best-practices/",
+      "/knowledge/dataops-devops/"
+    ],
+    "/blog/signs-data-infrastructure-holding-back/": [
+      "/authors/priya-nair/",
+      "/blog/build-data-driven-culture/",
+      "/blog/",
+      "/",
+      "/knowledge/cloud-data-platforms/",
+      "/knowledge/data-architecture-engineering/",
+      "/knowledge/"
+    ],
+    "/blog/what-is-master-data-management/": [
+      "/authors/priya-nair/",
+      "/blog/4dalert-vs-legacy-mdm/",
+      "/blog/ai-master-data-management/",
+      "/blog/data-modeling-crisis/",
+      "/blog/entity-resolution-ai/",
+      "/blog/",
+      "/blog/mdm-ai-era/",
+      "/blog/mdm-implementation-patterns/",
+      "/enterprise-solution-development/",
+      "/knowledge/data-governance-quality/",
+      "/knowledge/",
+      "/knowledge/master-data-management/"
+    ],
+    "/blog/cross-cloud-data-reconciliation/": [
+      "/authors/priya-nair/",
+      "/blog/automated-data-reconciliation/",
+      "/blog/data-reconciliation-guide/",
+      "/blog/databricks-vs-snowflake/",
+      "/blog/future-of-automated-data-reconciliation/",
+      "/blog/",
+      "/case-studies/manufacturing-data-reconciliation/",
+      "/knowledge/cloud-data-platforms/",
+      "/knowledge/data-architecture-engineering/",
+      "/knowledge/dataops-devops/",
+      "/knowledge/"
+    ],
+    "/blog/what-is-business-intelligence/": [
+      "/authors/priya-nair/",
+      "/bi-integration/",
+      "/blog/ai-business-intelligence/",
+      "/blog/build-data-driven-culture/",
+      "/blog/choose-right-analytics-platform/",
+      "/blog/data-driven-decision-making/",
+      "/blog/databricks-vs-snowflake/",
+      "/blog/",
+      "/knowledge/business-intelligence-analytics/",
+      "/knowledge/"
+    ],
+    "/blog/schema-compare-tools/": [
+      "/authors/sarah-mitchell/",
+      "/blog/database-ci-cd-pipeline/",
+      "/blog/",
+      "/blog/schema-compare-guide/",
+      "/knowledge/dataops-devops/",
+      "/products/"
+    ],
+    "/blog/entity-resolution-ai/": [
+      "/authors/sarah-mitchell/",
+      "/blog/4dalert-vs-legacy-mdm/",
+      "/blog/ai-master-data-management/",
+      "/blog/",
+      "/blog/mdm-ai-era/",
+      "/blog/mdm-implementation-patterns/",
+      "/blog/what-is-master-data-management/",
+      "/knowledge/master-data-management/"
+    ],
+    "/blog/mdm-implementation-patterns/": [
+      "/authors/sarah-mitchell/",
+      "/blog/4dalert-vs-legacy-mdm/",
+      "/blog/ai-master-data-management/",
+      "/blog/entity-resolution-ai/",
+      "/blog/",
+      "/blog/mdm-ai-era/",
+      "/blog/what-is-master-data-management/",
+      "/enterprise-solution-development/",
+      "/knowledge/data-governance-quality/",
+      "/knowledge/",
+      "/knowledge/master-data-management/"
+    ],
+    "/blog/real-cost-of-bad-data/": [
+      "/authors/sarah-mitchell/",
+      "/blog/ai-changing-data-quality/",
+      "/blog/data-quality-framework/",
+      "/blog/",
+      "/knowledge/data-governance-quality/",
+      "/knowledge/"
+    ],
+    "/tools/data-roi-calculator/": [
+      "/bi-integration/",
+      "/blog/data-quality-framework/",
+      "/blog/real-cost-of-bad-data/",
+      "/tools/"
+    ],
+    "/enterprise-solution-development/": [
+      "/blog/4dalert-vs-legacy-mdm/",
+      "/blog/ai-business-intelligence/",
+      "/blog/ai-changing-data-quality/",
+      "/blog/ai-master-data-management/",
+      "/blog/build-data-driven-culture/",
+      "/blog/cross-cloud-data-reconciliation/",
+      "/blog/data-modeling-crisis/",
+      "/blog/entity-resolution-ai/",
+      "/blog/mdm-ai-era/",
+      "/blog/mdm-implementation-patterns/",
+      "/blog/signs-data-infrastructure-holding-back/",
+      "/blog/what-is-master-data-management/",
+      "/",
+      "/knowledge/data-architecture-engineering/",
+      "/knowledge/data-governance-quality/",
+      "/knowledge/dataops-devops/",
+      "/tools/"
+    ],
+    "/advanced-analytics-ai/": [
+      "/blog/4dalert-vs-legacy-mdm/",
+      "/blog/agentic-ai-database-devops/",
+      "/blog/ai-agents-enterprise/",
+      "/blog/ai-business-intelligence/",
+      "/blog/ai-changing-data-quality/",
+      "/blog/ai-master-data-management/",
+      "/blog/automated-data-reconciliation/",
+      "/blog/build-data-driven-culture/",
+      "/blog/data-driven-decision-making/",
+      "/blog/data-modeling-crisis/",
+      "/blog/data-reconciliation-guide/",
+      "/blog/database-change-management/",
+      "/blog/database-ci-cd-pipeline/",
+      "/blog/databricks-vs-snowflake/",
+      "/blog/enterprise-rag-architecture/",
+      "/blog/entity-resolution-ai/",
+      "/blog/future-of-automated-data-reconciliation/",
+      "/blog/mdm-ai-era/",
+      "/blog/mdm-implementation-patterns/",
+      "/blog/real-cost-of-bad-data/",
+      "/blog/responsible-ai-framework/",
+      "/blog/schema-compare-tools/",
+      "/blog/schema-drift/",
+      "/blog/schema-migration-best-practices/",
+      "/blog/what-is-master-data-management/",
+      "/",
+      "/industries/",
+      "/knowledge/ai-machine-learning/",
+      "/knowledge/cloud-data-platforms/",
+      "/technologies/",
+      "/tools/data-roi-calculator/"
+    ],
+    "/compare/": [
+      "/blog/4dalert-vs-legacy-mdm/",
+      "/blog/databricks-vs-snowflake/",
+      "/blog/mdm-implementation-patterns/",
+      "/blog/what-is-master-data-management/",
+      "/case-studies/",
+      "/pricing/",
+      "/products/"
+    ],
+    "/bi-integration/": [
+      "/blog/ai-business-intelligence/",
+      "/blog/build-data-driven-culture/",
+      "/blog/choose-right-analytics-platform/",
+      "/blog/data-driven-decision-making/",
+      "/blog/data-modeling-crisis/",
+      "/blog/real-cost-of-bad-data/",
+      "/blog/signs-data-infrastructure-holding-back/",
+      "/blog/what-is-business-intelligence/",
+      "/",
+      "/knowledge/business-intelligence-analytics/"
+    ],
+    "/application-development-and-system-integration/": [
+      "/blog/build-data-driven-culture/",
+      "/blog/devops-best-practices/",
+      "/blog/signs-data-infrastructure-holding-back/",
+      "/"
+    ],
+    "/knowledge/master-data-management/": [
+      "/blog/mdm-ai-era/",
+      "/blog/mdm-implementation-patterns/",
+      "/blog/what-is-master-data-management/",
+      "/",
+      "/knowledge/ai-machine-learning/",
+      "/knowledge/business-intelligence-analytics/",
+      "/knowledge/cloud-data-platforms/",
+      "/knowledge/data-architecture-engineering/",
+      "/knowledge/data-governance-quality/",
+      "/knowledge/dataops-devops/",
+      "/knowledge/",
+      "/products/"
+    ],
+    "/technologies/": [
+      "/blog/what-is-business-intelligence/",
+      "/",
+      "/knowledge/cloud-data-platforms/"
+    ],
+    "/privacy-policy/": [
+      "/careers/apply/",
+      "/contact/",
+      "/knowledge/"
+    ],
+    "/careers/": [
+      "/careers/apply/"
+    ],
+    "/case-studies/manufacturing-data-reconciliation/": [
+      "/case-studies/financial-services-regulatory-reporting/",
+      "/case-studies/healthcare-dataops-automation/",
+      "/case-studies/"
+    ],
+    "/case-studies/healthcare-dataops-automation/": [
+      "/case-studies/financial-services-regulatory-reporting/",
+      "/case-studies/",
+      "/case-studies/manufacturing-data-reconciliation/"
+    ],
+    "/case-studies/financial-services-regulatory-reporting/": [
+      "/case-studies/healthcare-dataops-automation/",
+      "/case-studies/",
+      "/case-studies/manufacturing-data-reconciliation/",
+      "/"
+    ],
+    "/pricing/": [
+      "/compare/",
+      "/products/",
+      "/support/"
+    ],
+    "/book-meeting/": [
+      "/contact/",
+      "/",
+      "/knowledge/",
+      "/products/"
+    ],
+    "/support/": [
+      "/contact/"
+    ],
+    "/authors/": [
+      "/editorial-policy/",
+      "/knowledge/"
+    ],
+    "/knowledge/data-governance-quality/": [
+      "/enterprise-solution-development/",
+      "/knowledge/ai-machine-learning/",
+      "/knowledge/business-intelligence-analytics/",
+      "/knowledge/cloud-data-platforms/",
+      "/knowledge/data-architecture-engineering/",
+      "/knowledge/dataops-devops/",
+      "/knowledge/",
+      "/knowledge/master-data-management/"
+    ],
+    "/about/": [
+      "/",
+      "/knowledge/",
+      "/_partners/"
+    ],
+    "/industries/": [
+      "/"
+    ],
+    "/blog/": [
+      "/"
+    ],
+    "/knowledge/data-architecture-engineering/": [
+      "/knowledge/ai-machine-learning/",
+      "/knowledge/business-intelligence-analytics/",
+      "/knowledge/cloud-data-platforms/",
+      "/knowledge/data-governance-quality/",
+      "/knowledge/dataops-devops/",
+      "/knowledge/",
+      "/knowledge/master-data-management/"
+    ],
+    "/knowledge/business-intelligence-analytics/": [
+      "/knowledge/ai-machine-learning/",
+      "/knowledge/cloud-data-platforms/",
+      "/knowledge/data-architecture-engineering/",
+      "/knowledge/data-governance-quality/",
+      "/knowledge/dataops-devops/",
+      "/knowledge/",
+      "/knowledge/master-data-management/"
+    ],
+    "/knowledge/cloud-data-platforms/": [
+      "/knowledge/ai-machine-learning/",
+      "/knowledge/business-intelligence-analytics/",
+      "/knowledge/data-architecture-engineering/",
+      "/knowledge/data-governance-quality/",
+      "/knowledge/dataops-devops/",
+      "/knowledge/",
+      "/knowledge/master-data-management/"
+    ],
+    "/knowledge/dataops-devops/": [
+      "/knowledge/ai-machine-learning/",
+      "/knowledge/business-intelligence-analytics/",
+      "/knowledge/cloud-data-platforms/",
+      "/knowledge/data-architecture-engineering/",
+      "/knowledge/data-governance-quality/",
+      "/knowledge/",
+      "/knowledge/master-data-management/"
+    ],
+    "/knowledge/ai-machine-learning/": [
+      "/knowledge/business-intelligence-analytics/",
+      "/knowledge/cloud-data-platforms/",
+      "/knowledge/data-architecture-engineering/",
+      "/knowledge/data-governance-quality/",
+      "/knowledge/dataops-devops/",
+      "/knowledge/",
+      "/knowledge/master-data-management/"
+    ],
+    "/security/": [
+      "/knowledge/",
+      "/pricing/",
+      "/support/"
+    ],
+    "/knowledge/": [
+      "/support/"
+    ]
+  }
+}

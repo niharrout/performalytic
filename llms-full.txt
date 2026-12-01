@@ -61,7 +61,40 @@ Custom application development, continuous integration/continuous deployment (CI
 
 - **4DAlert** (https://4dalert.com): AI-powered data management platform built by Performalytic. Modules: AI-powered MDM and entity resolution, automated data reconciliation, data quality and observability, CI/CD pipeline automation, schema compare and version control (SQL Server, PostgreSQL, Oracle, Snowflake, and other databases), entity relationship modeling, and the Ask4D GenAI assistant. Product overview: https://performalytic.com/products/.
 - **Data ROI Calculator:** Free interactive tool that estimates cost savings from better data management (https://performalytic.com/tools/data-roi-calculator/).
+- **Pricing and engagement models:** Fixed scope, time and materials, retainer, and 4DAlert subscription, plus the cost drivers and quote process (https://performalytic.com/pricing/).
+- **Support:** 4DAlert product support channels (support@4dalert.com, https://4dalertsupport.com), consulting contacts, security reporting, and what to include in a request (https://performalytic.com/support/).
 - **Tools Hub:** https://performalytic.com/tools/
+
+### 4DAlert features
+
+- **Automated data reconciliation:** compares records across source systems, warehouses, and reports; explains every difference; routes exceptions to owners by domain.
+- **Data quality and observability:** profiles data and monitors freshness, volume, schema, distribution, and custom rules, with alerts before stakeholders are affected.
+- **Master data management and entity resolution:** deterministic, probabilistic, and ML-assisted matching; confidence-scored stewardship; survivorship rules; golden records.
+- **Schema compare and version control:** field-level comparison across environments, impact analysis, and a reviewable change record.
+- **CI/CD for data:** controlled database change pipelines with tests, approvals, rollback, and post-deployment verification.
+- **Entity relationship modeling:** visual models that connect business entities to the systems that store them.
+- **Ask4D GenAI assistant:** turns plain-language requests into structured change plans, explanations, and next steps.
+- **Connectors:** 100+ pre-built connectors, including Snowflake, BigQuery, Redshift, Databricks, SAP, Oracle, PostgreSQL, SQL Server, and Azure Synapse.
+
+### Deployment, security, and support
+
+- Deployment options: SaaS, customer VPC on AWS, Google Cloud, or Azure, and on-premises.
+- In VPC deployments, data stays inside the customer's security perimeter and region.
+- Compliance: AICPA SOC 2. Security posture and disclosure: https://performalytic.com/security/.
+- Product help: https://4dalertsupport.com and https://performalytic.com/support/.
+
+### Ideal customers
+
+- Enterprises and upper mid-market organizations with multiple source systems, a warehouse or lakehouse, and reporting that must agree.
+- Teams that need reconciliation, quality, MDM, or schema change control without assembling four separate tools.
+- Regulated industries where audit evidence, lineage, and repeatable controls matter.
+- AI teams that need governed, deduplicated, production-grade data before models can be trusted.
+
+## Pricing
+
+- Consulting is scoped as fixed scope, time and materials, or retainer, depending on definition quality and duration.
+- 4DAlert is quoted per deployment: modules, connected sources, and deployment model set the subscription; implementation and support are scoped separately.
+- Quote request: https://performalytic.com/contact/. Pricing detail: https://performalytic.com/pricing/.
 
 ## Industries Served
 

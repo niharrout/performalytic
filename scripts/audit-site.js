@@ -156,7 +156,7 @@ if (!fs.existsSync(llmsPath)) {
   errors.push('missing llms.txt');
 } else {
   const text = fs.readFileSync(llmsPath, 'utf8');
-  const urls = [...text.matchAll(/https:\/\/performalytic\.com[^\s)\]"'>]*/g)].map((m) => m[0]);
+  const urls = [...text.matchAll(/https:\/\/performalytic\.com[^\s)\]"'>]*/g)].map((m) => m[0].replace(/[.,;:]+$/, ''));
   for (const url of new Set(urls)) {
     const target = (url.slice(SITE.length) || '/').split('#')[0].split('?')[0] || '/';
     if (target.startsWith('/.well-known/') || /\.(txt|xml)$/i.test(target)) {
