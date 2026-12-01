@@ -349,6 +349,18 @@ The product is currently split across two domains with no category ownership. Fi
 | 4DAlert category and integration pages on `4dalert.com` | Product marketing | Separate repository and domain. |
 | Digital PR, podcasts, guest posts, backlinks | PR | Relationship work. |
 
+### Shipped 2026-12-01 — citation readiness (W1 template)
+
+| Area | Change | Files |
+|---|---|---|
+| Instrument | `npm run seo:citation` scores every content page against the 9-point extractable template and reports inbound contextual links for the eight targets. | `scripts/audit-citation-readiness.js` |
+| Targets | All seven live targets (the "4DAlert alternatives" page is `/compare/`) now pass 9/9: answer block, key facts, question H2s, table, standards + sources, Person author, contextual links, visible FAQ, review line. | `/blog/data-reconciliation-guide/`, `/blog/data-quality-framework/`, `/blog/choose-right-analytics-platform/`, `/blog/what-is-master-data-management/`, `/blog/enterprise-rag-architecture/`, `/products/`, `/compare/` |
+| Bug fix | Three guides carried `FAQPage` schema with **no visible FAQ**; added visible Q&A matching the schema. | same three blog targets |
+| Internal links | `/compare/` now receives 6 contextual links (was 2), from the MDM, reconciliation, and platform-comparison posts. | 4 blog posts |
+| Sources | Named standards added where the page had none: DAMA-DMBOK and ISO/IEC 25012 on the selection guide, DAMA-DMBOK on `/compare/`, vendor API docs on `/products/`. | 3 pages |
+
+Still open on the template: 22 content pages below 5/9 (mostly service, knowledge-hub and case-study pages that were never in scope), and question-shaped H2s on the remaining blog posts.
+
 ### Recommended next commit
 
 1. Run `npm run seo:audit` (already passing).
