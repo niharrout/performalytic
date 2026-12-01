@@ -359,7 +359,17 @@ The product is currently split across two domains with no category ownership. Fi
 | Internal links | `/compare/` now receives 6 contextual links (was 2), from the MDM, reconciliation, and platform-comparison posts. | 4 blog posts |
 | Sources | Named standards added where the page had none: DAMA-DMBOK and ISO/IEC 25012 on the selection guide, DAMA-DMBOK on `/compare/`, vendor API docs on `/products/`. | 3 pages |
 
-Still open on the template: 22 content pages below 5/9 (mostly service, knowledge-hub and case-study pages that were never in scope), and question-shaped H2s on the remaining blog posts.
+### Shipped 2026-12-01 - entity graph and extractability batch
+
+| Area | Change | Files |
+|---|---|---|
+| Site search | `WebSite` `SearchAction` on the home and knowledge pages; the knowledge search now reads `?q=`, so the action resolves to a real filtered result. | `index.html`, `/knowledge/` |
+| Product graph | `HowTo` JSON-LD for 4DAlert's four visible onboarding steps, alongside the existing `SoftwareApplication`, `Offer`, `featureList`, and `FAQPage` nodes. | `/products/` |
+| Glossary | Expanded from 10 to 20 terms, with the visible list and `DefinedTermSet` kept in sync; added data reconciliation, observability, schema drift, pipeline, ETL/ELT, lineage, contracts, stewardship, semantic layer, and AI agent. | `/knowledge/` |
+| Service pages | Four service pages moved from 3/9 to 9/9: quick answer, four key facts, an engagement table, standards with official sources (NIST AI RMF, EU AI Act, DAMA-DMBOK, ISO/IEC 25012, COBIT, OWASP ASVS, NIST SSDF, AICPA SOC 2), two question H2s, and a visible update line. | `/advanced-analytics-ai/`, `/bi-integration/`, `/enterprise-solution-development/`, `/application-development-and-system-integration/` |
+| Auditor | `llms.txt` URL checks now strip query strings and fragments before resolving the local file. | `scripts/audit-site.js` |
+
+Still open on the template: 16 content pages below 5/9 (the 30 blog posts at 5-8/9, case studies, industry and technology indexes, and knowledge hubs), and question-shaped H2s on the remaining blog posts.
 
 ### Recommended next commit
 
