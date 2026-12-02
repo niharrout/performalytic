@@ -500,7 +500,7 @@ nav.breadcrumb{background:none!important;border:0!important;box-shadow:none!impo
       <li><strong>Partitions and sharding:</strong> Partition schemes and distribution keys (critical for Snowflake, Redshift, BigQuery)</li>
       <li><strong>Permissions:</strong> Role-based access changes that could affect downstream consumers</li>
     </ul>
-    <p>The more comprehensively you compare, the fewer surprises you'll encounter in production. If you're also managing data quality across these schemas, our guide to <a href="/blog/data-modeling-crisis/">data modeling best practices</a> covers how to design schemas that resist drift.</p>
+    <p>The more comprehensively you compare, the fewer surprises you'll encounter in production. If you're also managing data quality across these schemas, our guide to <a href="/blog/data-modeling-crisis/">data modeling best practices</a> covers how to design schemas that resist drift. To keep the entity model itself in sync with every environment, see how <a href="/products/enterprise-data-modeling/">4DAlert generates ER diagrams from live metadata</a>.</p>
 
     <h2 id="schema-cicd">5. Schema CI/CD: Making It Part of Your Workflow</h2>
     <p>The most effective way to prevent schema drift is to treat schema changes like code changes — reviewed, tested, and deployed through a controlled pipeline. The surrounding process — who requests, approves, and audits each change — is <a href="/blog/database-change-management/">database change management</a>.</p>

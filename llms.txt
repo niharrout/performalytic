@@ -43,8 +43,9 @@
 
 ## Products
 
-- [4DAlert](https://4dalert.com): AI-powered data management platform by Performalytic - automated data reconciliation, data quality and observability, master data management and entity resolution, schema compare, CI/CD for data, and the Ask4D GenAI assistant. App and product site: https://4dalert.com
+- [4DAlert](https://4dalert.com): AI-powered data management platform by Performalytic - automated data reconciliation, data quality and observability, master data management and entity resolution, schema compare, enterprise data modeling and ER diagrams, CI/CD for data, and the Ask4D GenAI assistant. App and product site: https://4dalert.com
 - [4DAlert product overview](https://performalytic.com/products/): Modules, integrations, and use cases on performalytic.com
+- [4DAlert enterprise data modeling and ER diagrams](https://performalytic.com/products/enterprise-data-modeling/): Reverse-engineers live schemas into versioned ER diagrams, maps keys and cardinality, validates referential integrity, and detects model drift across environments.
 - [Pricing and engagement models](https://performalytic.com/pricing/): How consulting and 4DAlert work is scoped and quoted - fixed scope, time and materials, retainer, and platform subscription
 - [Support](https://performalytic.com/support/): 4DAlert product support channels, consulting contacts, security reporting, and what to include in a request
 - [Data ROI Calculator](https://performalytic.com/tools/data-roi-calculator/): Free interactive tool to estimate savings from better data
@@ -56,7 +57,7 @@
 - Master data management and entity resolution: deterministic, probabilistic, and ML-assisted matching; confidence-scored decisions; survivorship rules; golden records.
 - Schema compare and version control: field-level comparison across environments, impact analysis, and a reviewable change record.
 - CI/CD for data: controlled database change pipelines with tests, approvals, rollback, and post-deployment verification.
-- Entity relationship modeling: visual models that connect business entities to the systems that store them.
+- Entity relationship modeling and ER diagrams: reverse-engineers live schemas into versioned ER diagrams, maps entities, primary and foreign keys, and cardinality, validates referential integrity, detects model drift, and exports SQL DDL or diagram files.
 - Ask4D GenAI assistant: turns plain-language requests into structured change plans, explanations, and next steps.
 - 100+ pre-built connectors, including Snowflake, BigQuery, Redshift, Databricks, SAP, Oracle, PostgreSQL, SQL Server, and Azure Synapse.
 

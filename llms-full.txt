@@ -55,11 +55,11 @@ Custom application development, continuous integration/continuous deployment (CI
 - **Data Quality & Observability:** End-to-end visibility to monitor data quality across all stages of your data pipelines.
 - **CI/CD Pipeline Automation:** Streamline incremental database object changes through automated CI/CD pipelines.
 - **Schema Compare & Version Control:** Compare and version-control database objects across environments.
-- **Entity Relationship Modeling:** Maintain accurate relationships between core business entities such as Customers, Products, and Revenue.
+- **Entity Relationship Modeling &amp; ER Diagrams:** Reverse-engineer live database metadata into interactive, versioned entity-relationship diagrams. Map entities, primary and foreign keys, and cardinality; validate referential integrity; detect model drift across environments; link entities to glossary terms and owners; and export SQL DDL, SVG, PNG, or PDF. Dedicated module page: https://performalytic.com/products/enterprise-data-modeling/.
 
 ## Products & Tools
 
-- **4DAlert** (https://4dalert.com): AI-powered data management platform built by Performalytic. Modules: AI-powered MDM and entity resolution, automated data reconciliation, data quality and observability, CI/CD pipeline automation, schema compare and version control (SQL Server, PostgreSQL, Oracle, Snowflake, and other databases), entity relationship modeling, and the Ask4D GenAI assistant. Product overview: https://performalytic.com/products/.
+- **4DAlert** (https://4dalert.com): AI-powered data management platform built by Performalytic. Modules: AI-powered MDM and entity resolution, automated data reconciliation, data quality and observability, CI/CD pipeline automation, schema compare and version control (SQL Server, PostgreSQL, Oracle, Snowflake, and other databases), enterprise data modeling and ER diagrams (https://performalytic.com/products/enterprise-data-modeling/), and the Ask4D GenAI assistant. Product overview: https://performalytic.com/products/.
 - **Data ROI Calculator:** Free interactive tool that estimates cost savings from better data management (https://performalytic.com/tools/data-roi-calculator/).
 - **Pricing and engagement models:** Fixed scope, time and materials, retainer, and 4DAlert subscription, plus the cost drivers and quote process (https://performalytic.com/pricing/).
 - **Support:** 4DAlert product support channels (support@4dalert.com, https://4dalertsupport.com), consulting contacts, security reporting, and what to include in a request (https://performalytic.com/support/).
@@ -72,7 +72,7 @@ Custom application development, continuous integration/continuous deployment (CI
 - **Master data management and entity resolution:** deterministic, probabilistic, and ML-assisted matching; confidence-scored stewardship; survivorship rules; golden records.
 - **Schema compare and version control:** field-level comparison across environments, impact analysis, and a reviewable change record.
 - **CI/CD for data:** controlled database change pipelines with tests, approvals, rollback, and post-deployment verification.
-- **Entity relationship modeling:** visual models that connect business entities to the systems that store them.
+- **Entity relationship modeling and ER diagrams:** reverse-engineers live schemas into versioned ER diagrams, maps entities, primary and foreign keys, and cardinality, validates referential integrity, detects model drift, and exports SQL DDL or diagram files.
 - **Ask4D GenAI assistant:** turns plain-language requests into structured change plans, explanations, and next steps.
 - **Connectors:** 100+ pre-built connectors, including Snowflake, BigQuery, Redshift, Databricks, SAP, Oracle, PostgreSQL, SQL Server, and Azure Synapse.
 
