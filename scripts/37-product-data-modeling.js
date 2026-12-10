@@ -645,9 +645,11 @@ const main = `
 
 <section id="snapshot" aria-label="Product overview">
   <div class="container">
-    <div class="quick-answer">
-      <h2 id="snapshot-title">What is 4DAlert's enterprise data modeling and ER diagram feature?</h2>
-      <p>4DAlert's data modeling module reads metadata from your live databases, warehouses, and modeling projects and turns it into a governed entity model with interactive entity-relationship (ER) diagrams. It captures entities, attributes, primary and foreign keys, cardinality, constraints, and naming standards; compares logical and physical models across environments; and flags drift, orphaned keys, and undocumented changes. Models can be reviewed, versioned, and exported as SQL DDL or diagram files, and the same metadata feeds schema CI/CD and the Ask4D assistant.</p>
+    <div class="aeo-quick">
+      <div class="quick-answer">
+        <h2 id="snapshot-title">What is 4DAlert's enterprise data modeling and ER diagram feature?</h2>
+        <p>4DAlert's data modeling module reads metadata from your live databases, warehouses, and modeling projects and turns it into a governed entity model with interactive entity-relationship (ER) diagrams. It captures entities, attributes, primary and foreign keys, cardinality, constraints, and naming standards; compares logical and physical models across environments; and flags drift, orphaned keys, and undocumented changes. Models can be reviewed, versioned, and exported as SQL DDL or diagram files, and the same metadata feeds schema CI/CD and the Ask4D assistant.</p>
+      </div>
     </div>
     <div class="key-facts">
       <ul>

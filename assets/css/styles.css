@@ -1097,14 +1097,23 @@ h2[id],h3[id]{scroll-margin-top:96px}
 @media(max-width:768px){.footer-compliance{justify-content:center}}
 
 /* AEO/GEO: answer-first blocks, static FAQ cards, and visible freshness */
-.aeo-quick{padding:40px 0 0}
-.quick-answer{margin:28px 0;padding:22px 24px;border:1px solid rgba(96,165,250,.28);border-radius:16px;background:rgba(37,99,235,.08)}
-.quick-answer h2,.quick-answer h3{font-size:1.05rem;font-weight:800;line-height:1.35;margin:0 0 8px;color:var(--pa-t-strong)}
-.quick-answer p{margin:0;color:var(--pa-t-muted);line-height:1.7}
+.aeo-quick{padding:36px 0 0}
+.aeo-quick .quick-answer{margin-top:0}
+.aeo-quick .page-updated{max-width:880px;margin-left:auto;margin-right:auto}
+body .quick-answer{max-width:880px;margin:28px auto 36px;padding:22px 26px;
+  border:1px solid rgba(96,165,250,.24);border-left:4px solid var(--pa-at-blue);
+  border-radius:14px;background:rgba(37,99,235,.07);
+  box-shadow:0 10px 30px rgba(2,6,23,.10)}
+body .quick-answer h2,body .quick-answer h3{font-size:1.08rem;font-weight:800;line-height:1.4;
+  letter-spacing:-.01em;margin:0 0 8px;color:var(--pa-t-strong);text-transform:none}
+body .quick-answer p{margin:0;color:var(--pa-t-muted);line-height:1.72;font-size:.98rem}
+body .quick-answer .qa-meta{display:block;margin-top:12px;font-size:.75rem;
+  color:var(--pa-t-dim);letter-spacing:0}
 .post-faq{padding:56px 0;border-top:1px solid var(--pa-wd-004)}
 .post-faq .faq-item{padding:20px}
 .post-faq .faq-item h3{font-size:1rem;font-weight:700;color:var(--pa-t);margin:0 0 .5rem}
 .post-faq .faq-item p{font-size:.95rem;color:var(--pa-t-muted);margin:0;line-height:1.7}
+.page-meta{padding:20px 0 0}
 .page-updated{margin:18px 0 0;font-size:.82rem;color:var(--pa-t-dim)}
 .page-updated a{color:var(--pa-at-blue);text-decoration:underline;text-underline-offset:2px}
 .quick-answer-facts{margin:14px 0 0;padding-left:20px;display:grid;gap:6px}
@@ -1121,4 +1130,4 @@ h2[id],h3[id]{scroll-margin-top:96px}
 .aeo-table tr:last-child td{border-bottom:none}
 .aeo-sources{font-size:.86rem;line-height:1.7;color:var(--pa-t-dim);border-top:1px solid var(--pa-wd-004);padding-top:16px;margin-top:24px}
 .aeo-sources a{color:var(--pa-at-blue);text-decoration:underline;text-underline-offset:2px}
-@media(max-width:640px){.quick-answer{padding:18px 18px}.post-faq{padding:40px 0}.aeo-reference{padding:40px 0}.aeo-reference h2{font-size:1.15rem}}
+@media(max-width:640px){body .quick-answer{padding:18px 20px;margin:20px auto 30px}.aeo-quick{padding:28px 0 0}.post-faq{padding:40px 0}.aeo-reference{padding:40px 0}.aeo-reference h2{font-size:1.15rem}}
