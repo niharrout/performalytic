@@ -61,6 +61,7 @@ for (const url of NEW_PAGES) {
   if ($('h1').length !== 1) errors.push(`${url}: ${$('h1').length} h1 elements`);
   if ($('main#main-content').length !== 1) errors.push(`${url}: main missing`);
   if ($('footer').length !== 1) errors.push(`${url}: footer missing`);
+  if (!html.includes('/assets/js/analytics.js')) errors.push(`${url}: analytics loader missing`);
 
   const canonical = $('link[rel="canonical"]').attr('href') || '';
   if (canonical !== SITE + url) errors.push(`${url}: canonical ${canonical}`);
@@ -131,6 +132,11 @@ if (!webConfig.includes('growth-redirects:start')) errors.push('web.config missi
 if (!webConfig.includes('statusCode="410"')) errors.push('web.config missing 410 rule');
 const redirectsFile = fs.readFileSync(path.join(ROOT, '_redirects'), 'utf8');
 if (!redirectsFile.includes('/why-us/ /about/ 301')) errors.push('_redirects missing why-us rule');
+
+const analytics = fs.readFileSync(path.join(ROOT, 'assets', 'js', 'analytics.js'), 'utf8');
+for (const eventName of ['cta_click', 'generate_lead', 'outbound_click']) {
+  if (!analytics.includes(eventName)) errors.push(`analytics missing ${eventName}`);
+}
 
 // Each redirect target must exist as a page.
 for (const to of new Set(Object.values(REDIRECTS))) {

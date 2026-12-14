@@ -96,6 +96,54 @@
     true
   );
 
+  // Lead CTA tracking. These are the paths that move a visitor toward a
+  // conversation or a purchase decision, not general outbound links.
+  var LEAD_PATHS = ['/contact/', '/book-meeting/', '/pricing/'];
+  document.addEventListener(
+    'click',
+    function (event) {
+      var link = event.target && event.target.closest ? event.target.closest('a[href]') : null;
+      if (!link || !window.gtag) return;
+      var path;
+      try {
+        path = new URL(link.href, window.location.origin).pathname;
+      } catch (e) {
+        return;
+      }
+      if (LEAD_PATHS.indexOf(path) === -1) return;
+      var location = link.closest('footer')
+        ? 'footer'
+        : link.closest('header')
+          ? 'nav'
+          : (link.closest('section') && (link.closest('section').id || link.closest('section').getAttribute('aria-label'))) || 'page';
+      window.gtag('event', 'cta_click', {
+        cta_target: path,
+        cta_text: (link.textContent || '').trim().slice(0, 100),
+        cta_location: location,
+        page_location: window.location.href
+      });
+    },
+    true
+  );
+
+  // Contact form submissions. Tool forms are excluded; they emit their own
+  // tool_complete/tool_action events.
+  document.addEventListener(
+    'submit',
+    function (event) {
+      var form = event.target;
+      if (!form || !window.gtag || form.hasAttribute('data-tool-form')) return;
+      var action = form.getAttribute('action') || '';
+      if (action.indexOf('/contact/') === -1) return;
+      if (form.checkValidity && !form.checkValidity()) return;
+      window.gtag('event', 'generate_lead', {
+        form_id: form.id || 'contact_form',
+        page_location: window.location.href
+      });
+    },
+    true
+  );
+
   window.paLoadAnalytics = load;
   window.paTrackAIReferral = trackAIReferral;
 
