@@ -191,7 +191,7 @@ nav .container{display:flex;align-items:center;justify-content:space-between;hei
 
 /* FOOTER */
 footer{background:var(--pa-bg-deep);border-top:1px solid var(--pa-wd-004);padding:64px 0 24px}
-.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:48px;margin-bottom:40px}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr 1fr;gap:48px;margin-bottom:40px}
 .footer-brand-logo{width:151px;height:56px;max-width:100%;object-fit:contain;object-position:left center;display:block;margin-bottom:16px}
 .footer-brand p{font-size:.82rem;color:var(--pa-t-dim);line-height:1.65;max-width:300px;margin-bottom:0}
 .footer-social{display:flex;gap:10px;margin-top:20px}
@@ -400,8 +400,9 @@ nav.breadcrumb{position:static!important;top:auto!important;left:auto!important;
 @media(max-width:640px){.lp-table-wrap{overflow:visible;border:0;border-radius:0;margin:18px 0 24px}.lp-table{display:block;min-width:0;font-size:.9rem}.lp-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.lp-table tbody,.lp-table tr,.lp-table td{display:block;width:100%}.lp-table tr{padding:16px 18px;border:1px solid var(--pa-wd-006);border-radius:14px;background:var(--pa-wb-002);margin-bottom:12px}.lp-table td{border:0;padding:7px 0;line-height:1.6;font-size:.88rem}.lp-table td+td{border-top:1px solid var(--pa-wd-004);margin-top:4px;padding-top:10px}.lp-table td::before{content:attr(data-label);display:block;font-size:.64rem;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--pa-t-dim);margin-bottom:3px}.lp-table td:first-child{font-size:1rem;font-weight:750;color:var(--pa-t-strong);padding-top:0}.lp-table td:first-child::before{display:none}.lp-table tr:last-child td{border-bottom:0}}
 </style>
 <style nonce="P3rf0rm4lyt1c" data-nav-breakpoint>@media(max-width:1000px){nav:not(.mobile-menu) .nav-links,nav:not(.mobile-menu) .nav-cta{display:none}.menu-toggle{display:flex}}</style>
-</head>
+<link rel="stylesheet" href="/assets/css/polish.css?v=1" /></head>
 <body>
+<a href="#main-content" class="sr-only skip-link" style="position:absolute;top:-100%;left:16px;z-index:9999;background:#2563eb;color:#fff;padding:12px 24px;border-radius:0 0 8px 8px;font-weight:600;font-size:.9rem;text-decoration:none">Skip to main content</a>
 
 <header>
 <nav aria-label="Main navigation">
@@ -484,7 +485,7 @@ nav.breadcrumb{position:static!important;top:auto!important;left:auto!important;
 </nav>
 </header>
 
-<main>
+<main id="main-content">
 
 <!-- HERO -->
 <section class="blog-hero" aria-label="Blog hero">
@@ -1278,12 +1279,16 @@ nav.breadcrumb{position:static!important;top:auto!important;left:auto!important;
 <a href="/tools/">Tools &amp; Calculators</a>
 <a href="/contact/">Contact</a>
 </div>
-</div>
+
+<div class="footer-col">
+<h5>Platform Partners</h5>
+<a href="https://aws.amazon.com/" target="_blank" rel="noopener noreferrer">AWS</a>
+<a href="https://cloud.google.com/" target="_blank" rel="noopener noreferrer">Google Cloud</a>
+<a href="https://azure.microsoft.com/" target="_blank" rel="noopener noreferrer">Microsoft Azure</a>
+<a href="https://www.salesforce.com/" target="_blank" rel="noopener noreferrer">Salesforce</a>
+</div></div>
 <div class="footer-bottom">
-<span>&copy; 2026 Performalytic. All rights reserved.</span><div class="footer-compliance"><a href="/security/" class="compliance-badge" title="SOC 2 Type II Certified">SOC 2</a><a href="/security/" class="compliance-badge" title="GDPR Compliant">GDPR</a><a href="/security/" class="compliance-badge" title="HIPAA Compliant">HIPAA</a></div><div class="footer-bottom-links">
-<a href="/privacy-policy/">Privacy Policy</a>
-<a href="/terms-conditions/">Terms of Service</a>
-<a href="/sitemap.html">Sitemap</a></div>
+<span>&copy; 2026 Performalytic. All rights reserved.</span><div class="footer-compliance"><a href="/security/" class="compliance-badge" title="SOC 2 Type II Certified">SOC 2</a><a href="/security/" class="compliance-badge" title="GDPR Compliant">GDPR</a><a href="/security/" class="compliance-badge" title="HIPAA Compliant">HIPAA</a></div><div class="footer-bottom-links"><a href="/privacy-policy/">Privacy Policy</a> <a href="/terms-conditions/">Terms &amp; Conditions</a> <a href="/cookie-policy/">Cookie Policy</a> <a href="/security/">Security</a> <a href="/sitemap.html">Sitemap</a></div>
 </div>
 </div>
 </footer>
