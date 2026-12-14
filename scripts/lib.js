@@ -61,7 +61,12 @@ function walkHtml(dir = ROOT, out = []) {
     if (['node_modules', '.git', 'assets', 'scripts', 'reports'].includes(e.name)) continue;
     const p = path.join(dir, e.name);
     if (e.isDirectory()) walkHtml(p, out);
-    else if (e.name === 'index.html') out.push(p);
+    else if (e.name === 'index.html') {
+      // Redirect stubs are not content pages: keep them out of audits, the
+      // sitemap, and sitewide nav/footer rewrites.
+      const html = fs.readFileSync(p, 'utf8');
+      if (!html.includes('<!-- redirect-page -->')) out.push(p);
+    }
   }
   return out;
 }
@@ -103,4 +108,6 @@ function mapJsonLd(html, fn) {
   });
 }
 
-module.exports = { ROOT, SITE, TODAY, AUTHORS, isoDate, getPosts, walkHtml, pageUrl, esc, read, write, replaceOrThrow, jsonLdBlocks, mapJsonLd };
+const NONCE = 'P3rf0rm4lyt1c';
+
+module.exports = { ROOT, SITE, TODAY, NONCE, AUTHORS, isoDate, getPosts, walkHtml, pageUrl, esc, read, write, replaceOrThrow, jsonLdBlocks, mapJsonLd };

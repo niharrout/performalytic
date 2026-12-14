@@ -35,13 +35,13 @@
       <description>How AI transforms master data management — from entity resolution and survivorship to golden record automation — and how AI-based MDM differs from legacy platforms.</description>
     </item>
     <item>
-      <title>Data Reconciliation: The Complete Guide for 2026</title>
+      <title>Data Reconciliation Guide: Types, Tools &amp; Checklist</title>
       <link>https://performalytic.com/blog/data-reconciliation-guide/</link>
       <guid isPermaLink="true">https://performalytic.com/blog/data-reconciliation-guide/</guid>
       <pubDate>Fri, 18 Sep 2026 09:00:00 GMT</pubDate>
       <dc:creator>James Carter</dc:creator>
       <category>Data &amp; Analytics</category>
-      <description>A comprehensive guide to data reconciliation. Learn types, techniques, tools (including 4DAlert), best practices, and implementation strategies to ensure data consistency across all your systems.</description>
+      <description>Types, techniques, tools, and a step-by-step checklist for reconciling data across systems. Includes controls for close, migration, and audit.</description>
     </item>
     <item>
       <title>MDM Implementation Patterns: Registry, Consolidation, and Coexistence</title>
@@ -53,13 +53,13 @@
       <description>Choosing the wrong MDM architecture pattern wastes months of effort. This guide breaks down the three canonical patterns — when to use each and how to migrate between them.</description>
     </item>
     <item>
-      <title>The Real Cost of Bad Data: How Poor Data Quality Impacts Your Bottom Line</title>
+      <title>The Real Cost of Bad Data: 2026 Calculator</title>
       <link>https://performalytic.com/blog/real-cost-of-bad-data/</link>
       <guid isPermaLink="true">https://performalytic.com/blog/real-cost-of-bad-data/</guid>
       <pubDate>Thu, 10 Sep 2026 09:00:00 GMT</pubDate>
       <dc:creator>Sarah Mitchell</dc:creator>
       <category>Data &amp; Analytics</category>
-      <description>Bad data costs enterprises millions every year. Learn how poor data quality impacts your bottom line and what to do about it.</description>
+      <description>How much bad data costs, how to estimate rework and lost productivity, and a free calculator to size the problem for your business.</description>
     </item>
     <item>
       <title>Agentic AI in Database DevOps: A Practical Guide for 2026</title>
@@ -89,31 +89,31 @@
       <description>We compare 12 schema compare tools - SSMS, pgAdmin, Flyway, Liquibase, Atlas, Redgate, dbForge, Bytebase and more - by engine coverage, diff depth, and CI fit.</description>
     </item>
     <item>
-      <title>Database CI/CD: How to Build a Schema Change Pipeline</title>
+      <title>Database CI/CD Pipeline: 7 Stages &amp; Tools (2026)</title>
       <link>https://performalytic.com/blog/database-ci-cd-pipeline/</link>
       <guid isPermaLink="true">https://performalytic.com/blog/database-ci-cd-pipeline/</guid>
       <pubDate>Tue, 06 Oct 2026 09:00:00 GMT</pubDate>
       <dc:creator>James Carter</dc:creator>
       <category>Cloud</category>
-      <description>Database CI/CD puts schema changes through an automated pipeline instead of a ticket. The seven stages, the tooling, and where agentic AI fits into database DevOps.</description>
+      <description>The seven stages of a database CI/CD pipeline, the tools that support them, and how to add schema review, testing, and rollback.</description>
     </item>
     <item>
-      <title>Database Change Management: The Complete Guide</title>
+      <title>Database Change Management: Process &amp; Tools (2026)</title>
       <link>https://performalytic.com/blog/database-change-management/</link>
       <guid isPermaLink="true">https://performalytic.com/blog/database-change-management/</guid>
       <pubDate>Tue, 06 Oct 2026 09:00:00 GMT</pubDate>
       <dc:creator>Priya Nair</dc:creator>
       <category>Cloud</category>
-      <description>Database change management is how teams plan, approve, test, and audit every schema change. Learn the lifecycle, roles, risk tiers, and tooling.</description>
+      <description>How to plan, approve, test, and audit database changes. Includes risk tiers, roles, tooling, and a release checklist.</description>
     </item>
     <item>
-      <title>What Is Schema Drift? Causes, Detection, and Prevention</title>
+      <title>Schema Drift: Causes, Detection &amp; Prevention (2026)</title>
       <link>https://performalytic.com/blog/schema-drift/</link>
       <guid isPermaLink="true">https://performalytic.com/blog/schema-drift/</guid>
       <pubDate>Tue, 06 Oct 2026 09:00:00 GMT</pubDate>
       <dc:creator>James Carter</dc:creator>
       <category>Data &amp; Analytics</category>
-      <description>Schema drift is any unplanned change to a data structure that downstream consumers never agreed to. Learn the causes, how to detect it, and how to stop it.</description>
+      <description>What schema drift is, why environments diverge, how to detect it, and how to prevent unplanned changes from breaking releases.</description>
     </item>
     <item>
       <title>DevOps Best Practices for Data Teams: CI/CD, Automation &amp; More</title>
@@ -179,40 +179,40 @@
       <description>A comprehensive guide to building a responsible AI framework covering governance, bias mitigation, and compliance.</description>
     </item>
     <item>
-      <title>Automated Data Reconciliation: The Ultimate Guide for 2026</title>
+      <title>Automated Data Reconciliation: How It Works (2026)</title>
       <link>https://performalytic.com/blog/automated-data-reconciliation/</link>
       <guid isPermaLink="true">https://performalytic.com/blog/automated-data-reconciliation/</guid>
       <pubDate>Sun, 19 Jul 2026 09:00:00 GMT</pubDate>
       <dc:creator>James Carter</dc:creator>
       <category>Data &amp; Analytics</category>
-      <description>Learn how automated data reconciliation improves accuracy, efficiency, and trust across your data pipelines.</description>
+      <description>How automated reconciliation compares records, applies tolerances, routes exceptions, and creates audit evidence. Includes a readiness checklist.</description>
     </item>
     <item>
-      <title>Databricks vs Snowflake: The Complete Comparison Guide for 2026</title>
+      <title>Databricks vs Snowflake: 2026 Decision Guide</title>
       <link>https://performalytic.com/blog/databricks-vs-snowflake/</link>
       <guid isPermaLink="true">https://performalytic.com/blog/databricks-vs-snowflake/</guid>
       <pubDate>Sun, 19 Jul 2026 09:00:00 GMT</pubDate>
       <dc:creator>James Carter</dc:creator>
       <category>Data &amp; Analytics</category>
-      <description>An in-depth, vendor-agnostic comparison of architecture, performance, pricing, and use cases for the two leading data platforms.</description>
+      <description>A practical comparison of Databricks and Snowflake across workload fit, governance, cost, and delivery model, with a decision framework for 2026.</description>
     </item>
     <item>
-      <title>AI Agents in the Enterprise: From Copilots to Autonomous Workflows</title>
+      <title>AI Agents in the Enterprise: Architecture &amp; Governance</title>
       <link>https://performalytic.com/blog/ai-agents-enterprise/</link>
       <guid isPermaLink="true">https://performalytic.com/blog/ai-agents-enterprise/</guid>
       <pubDate>Sun, 19 Jul 2026 09:00:00 GMT</pubDate>
       <dc:creator>David Kim</dc:creator>
       <category>AI &amp; Machine Learning</category>
-      <description>How agentic AI workflows differ from copilots, key architecture patterns, and best practices for enterprise deployment.</description>
+      <description>Architecture patterns, permissions, human approval, evaluation, and governance for enterprise AI agents that take real actions.</description>
     </item>
     <item>
-      <title>Enterprise RAG Architecture: A Practical Guide for 2026</title>
+      <title>Enterprise RAG Architecture: Production Guide (2026)</title>
       <link>https://performalytic.com/blog/enterprise-rag-architecture/</link>
       <guid isPermaLink="true">https://performalytic.com/blog/enterprise-rag-architecture/</guid>
       <pubDate>Sun, 19 Jul 2026 09:00:00 GMT</pubDate>
       <dc:creator>Sarah Mitchell</dc:creator>
       <category>AI &amp; Machine Learning</category>
-      <description>A comprehensive guide to enterprise RAG architecture. Learn implementation patterns, design decisions, evaluation metrics, and common pitfalls for building production-ready RAG systems.</description>
+      <description>A production guide to enterprise RAG architecture: retrieval, chunking, permissions, citations, evaluation, and the failure modes to design around.</description>
     </item>
     <item>
       <title>What is Business Intelligence? A Complete Guide for 2026</title>
@@ -233,13 +233,13 @@
       <description>A practical guide to data literacy, governance, and fostering a culture of analytics in your organization.</description>
     </item>
     <item>
-      <title>The Ultimate Guide to Data-Driven Decision Making in 2026</title>
+      <title>Data-Driven Decision Making: Framework &amp; Examples</title>
       <link>https://performalytic.com/blog/data-driven-decision-making/</link>
       <guid isPermaLink="true">https://performalytic.com/blog/data-driven-decision-making/</guid>
       <pubDate>Thu, 15 Jan 2026 09:00:00 GMT</pubDate>
       <dc:creator>James Carter</dc:creator>
       <category>Data &amp; Analytics</category>
-      <description>Learn how modern enterprises leverage data analytics, AI, and business intelligence to make smarter decisions.</description>
+      <description>A practical framework for data-driven decisions: metrics, owners, decision rights, analytics, and the operating model that makes it stick.</description>
     </item>
     <item>
       <title>How to Choose the Right Analytics Platform: A Decision Guide for Enterprise Leaders</title>

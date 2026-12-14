@@ -61,6 +61,13 @@ Custom application development, continuous integration/continuous deployment (CI
 
 - **4DAlert** (https://4dalert.com): AI-powered data management platform built by Performalytic. Modules: AI-powered MDM and entity resolution, automated data reconciliation, data quality and observability, CI/CD pipeline automation, schema compare and version control (SQL Server, PostgreSQL, Oracle, Snowflake, and other databases), enterprise data modeling and ER diagrams (https://performalytic.com/products/enterprise-data-modeling/), and the Ask4D GenAI assistant. Product overview: https://performalytic.com/products/.
 - **Data ROI Calculator:** Free interactive tool that estimates cost savings from better data management (https://performalytic.com/tools/data-roi-calculator/).
+- **4DAlert Data Reconciliation:** Automated source-to-target comparison with business rules, tolerances, exception ownership, and audit history (https://performalytic.com/products/data-reconciliation/).
+- **4DAlert Data Quality:** Rules, profiling, freshness and volume checks, anomaly detection, and owner-based scorecards (https://performalytic.com/products/data-quality/).
+- **4DAlert Master Data Management:** Domain modeling, matching, survivorship, golden records, hierarchies, and stewardship (https://performalytic.com/products/master-data-management/).
+- **4DAlert Schema Compare:** Environment diff, drift detection, migration scripts, review gates, and CI/CD integration (https://performalytic.com/products/schema-compare/).
+- **Data Reconciliation Checklist:** A 12-point readiness review for close, migration, and critical data flows (https://performalytic.com/tools/reconciliation-checklist/).
+- **RAG Readiness Assessment:** Score data, content, retrieval, evaluation, security, and governance readiness (https://performalytic.com/tools/rag-readiness-assessment/).
+- **Cost of Bad Data Calculator:** Estimate annual correction and rework cost from data errors (https://performalytic.com/tools/data-quality-cost-calculator/).
 - **Pricing and engagement models:** Fixed scope, time and materials, retainer, and 4DAlert subscription, plus the cost drivers and quote process (https://performalytic.com/pricing/).
 - **Support:** 4DAlert product support channels (support@4dalert.com, https://4dalertsupport.com), consulting contacts, security reporting, and what to include in a request (https://performalytic.com/support/).
 - **Tools Hub:** https://performalytic.com/tools/
@@ -241,14 +248,14 @@ DataOps, CI/CD for data, schema compare, and automated data reconciliation.
 
 ## Blog Articles
 
-- Databricks vs Snowflake: The Complete Comparison Guide for 2026 — https://performalytic.com/blog/databricks-vs-snowflake/
-- Enterprise RAG Architecture: A Practical Guide for 2026 — https://performalytic.com/blog/enterprise-rag-architecture/
-- AI Agents in the Enterprise: From Copilots to Autonomous Workflows — https://performalytic.com/blog/ai-agents-enterprise/
-- The Real Cost of Bad Data — https://performalytic.com/blog/real-cost-of-bad-data/
+- Databricks vs Snowflake: 2026 Decision Guide — https://performalytic.com/blog/databricks-vs-snowflake/
+- Enterprise RAG Architecture: Production Guide (2026) — https://performalytic.com/blog/enterprise-rag-architecture/
+- AI Agents in the Enterprise: Architecture & Governance — https://performalytic.com/blog/ai-agents-enterprise/
+- The Real Cost of Bad Data: 2026 Calculator — https://performalytic.com/blog/real-cost-of-bad-data/
 - Master Data Management (MDM) in the AI Era — https://performalytic.com/blog/mdm-ai-era/
 - What Is Master Data Management (MDM)? A Complete Guide — https://performalytic.com/blog/what-is-master-data-management/
 - Building a Responsible AI Framework — https://performalytic.com/blog/responsible-ai-framework/
-- Automated Data Reconciliation: The Ultimate Guide for 2026 — https://performalytic.com/blog/automated-data-reconciliation/
+- Automated Data Reconciliation: How It Works (2026) — https://performalytic.com/blog/automated-data-reconciliation/
 - How to Build a Data-Driven Culture — https://performalytic.com/blog/build-data-driven-culture/
 - What is Business Intelligence? A Complete Guide for 2026 — https://performalytic.com/blog/what-is-business-intelligence/
 - The Data Modeling Crisis: Why 89% of Teams Struggle with Semantics — https://performalytic.com/blog/data-modeling-crisis/
@@ -257,13 +264,13 @@ DataOps, CI/CD for data, schema compare, and automated data reconciliation.
 - DevOps Best Practices for Data Teams — https://performalytic.com/blog/devops-best-practices/
 - How to Choose the Right Analytics Platform — https://performalytic.com/blog/choose-right-analytics-platform/
 - Data Reconciliation Across Cloud Platforms — https://performalytic.com/blog/cross-cloud-data-reconciliation/
-- The Ultimate Guide to Data-Driven Decision Making in 2026 — https://performalytic.com/blog/data-driven-decision-making/
+- Data-Driven Decision Making: Framework & Examples — https://performalytic.com/blog/data-driven-decision-making/
 - How AI is Transforming Business Intelligence — https://performalytic.com/blog/ai-business-intelligence/
 - The Ultimate Guide to Schema Compare & CI/CD for Databases — https://performalytic.com/blog/schema-compare-guide/
 - Building a Data Quality Framework That Actually Works — https://performalytic.com/blog/data-quality-framework/
 
-- Database CI/CD: How to Build a Schema Change Pipeline — https://performalytic.com/blog/database-ci-cd-pipeline/
-- Data Reconciliation: The Complete Guide for 2026 — https://performalytic.com/blog/data-reconciliation-guide/
+- Database CI/CD Pipeline: 7 Stages & Tools (2026) — https://performalytic.com/blog/database-ci-cd-pipeline/
+- Data Reconciliation Guide: Types, Tools & Checklist — https://performalytic.com/blog/data-reconciliation-guide/
 - MDM Implementation Patterns: Registry, Consolidation, and Coexistence — https://performalytic.com/blog/mdm-implementation-patterns/
 - The Future of Automated Data Reconciliation — https://performalytic.com/blog/future-of-automated-data-reconciliation/
 - AI-Based Master Data Management: The Complete Guide for 2026 — https://performalytic.com/blog/ai-master-data-management/
@@ -273,8 +280,8 @@ DataOps, CI/CD for data, schema compare, and automated data reconciliation.
 - Agentic AI in Database DevOps: A Practical Guide for 2026 — https://performalytic.com/blog/agentic-ai-database-devops/
 - 12 Schema Compare Tools Compared for 2026 — https://performalytic.com/blog/schema-compare-tools/
 - Schema Migration Best Practices: Expand, Contract, and Rollback — https://performalytic.com/blog/schema-migration-best-practices/
-- What Is Schema Drift? Causes, Detection, and Prevention — https://performalytic.com/blog/schema-drift/
-- Database Change Management: The Complete Guide for 2026 — https://performalytic.com/blog/database-change-management/
+- Schema Drift: Causes, Detection & Prevention (2026) — https://performalytic.com/blog/schema-drift/
+- Database Change Management: Process & Tools (2026) — https://performalytic.com/blog/database-change-management/
 
 ## Full Site Index
 
@@ -284,7 +291,14 @@ DataOps, CI/CD for data, schema compare, and automated data reconciliation.
 - Advanced Analytics & AI: https://performalytic.com/advanced-analytics-ai/
 - BI Integration: https://performalytic.com/bi-integration/
 - Application Development & System Integration: https://performalytic.com/application-development-and-system-integration/
+- Data Engineering & DevOps: https://performalytic.com/data-engineering-devops/
+- Data Management & MDM: https://performalytic.com/data-management-mdm/
+- AI Consulting: https://performalytic.com/ai-consulting/
 - Products: https://performalytic.com/products/
+- 4DAlert Data Reconciliation: https://performalytic.com/products/data-reconciliation/
+- 4DAlert Data Quality: https://performalytic.com/products/data-quality/
+- 4DAlert Master Data Management: https://performalytic.com/products/master-data-management/
+- 4DAlert Schema Compare: https://performalytic.com/products/schema-compare/
 - 4DAlert app: https://4dalert.com
 - Technologies: https://performalytic.com/technologies/
 - Industries: https://performalytic.com/industries/
@@ -292,6 +306,9 @@ DataOps, CI/CD for data, schema compare, and automated data reconciliation.
 - Testimonials: https://performalytic.com/testimonials/
 - Blog: https://performalytic.com/blog/
 - Tools: https://performalytic.com/tools/
+- Data Reconciliation Checklist: https://performalytic.com/tools/reconciliation-checklist/
+- RAG Readiness Assessment: https://performalytic.com/tools/rag-readiness-assessment/
+- Cost of Bad Data Calculator: https://performalytic.com/tools/data-quality-cost-calculator/
 - Knowledge Hub: https://performalytic.com/knowledge/
 - Knowledge Hub — Data Architecture & Engineering: https://performalytic.com/knowledge/data-architecture-engineering/
 - Knowledge Hub — Business Intelligence & Analytics: https://performalytic.com/knowledge/business-intelligence-analytics/
@@ -333,6 +350,10 @@ Performalytic's guides are written by practitioners. Author pages list each writ
 ## Chicago
 
 Performalytic is headquartered at 111 W. Jackson Blvd, Suite 1700, Chicago, IL 60604. Chicago consulting page: https://performalytic.com/chicago/
+- Chicago data analytics consulting: https://performalytic.com/chicago/data-analytics-consulting/
+- Chicago AI consulting: https://performalytic.com/chicago/ai-consulting/
+- Chicago Power BI consulting: https://performalytic.com/chicago/power-bi-consulting/
+- Chicago data engineering: https://performalytic.com/chicago/data-engineering/
 
 ## AI Crawling & Usage
 

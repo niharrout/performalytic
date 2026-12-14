@@ -31,7 +31,9 @@ function walk(dir, out) {
 
 const allFiles = walk(ROOT, []);
 const fileSet = new Set(allFiles);
-const htmlFiles = allFiles.filter((f) => f.endsWith('.html'));
+const htmlFiles = allFiles
+  .filter((f) => f.endsWith('.html'))
+  .filter((f) => !fs.readFileSync(path.join(ROOT, f), 'utf8').includes('<!-- redirect-page -->'));
 
 function exists(target) {
   const clean = target.replace(/^\/+/, '').replace(/\/+$/, '');

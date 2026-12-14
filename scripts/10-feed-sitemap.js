@@ -71,7 +71,10 @@ const files = [];
   for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
     const p = path.join(dir, e.name);
     if (e.isDirectory()) { if (!EXCLUDE_DIRS.includes(e.name)) walk(p); }
-    else if (e.name.endsWith('.html') && !EXCLUDE_FILES.includes(e.name) && !e.name.startsWith('__')) files.push(p);
+    else if (e.name.endsWith('.html') && !EXCLUDE_FILES.includes(e.name) && !e.name.startsWith('__')) {
+      const html = fs.readFileSync(p, 'utf8');
+      if (!html.includes('<!-- redirect-page -->')) files.push(p);
+    }
   }
 })(ROOT);
 

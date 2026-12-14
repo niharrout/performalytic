@@ -16,6 +16,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://performalytic.com/ai-consulting/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://performalytic.com/application-development-and-system-integration/</loc>
     <lastmod>2026-12-01</lastmod>
     <priority>0.6</priority>
@@ -117,7 +122,7 @@
   </url>
   <url>
     <loc>https://performalytic.com/blog/data-modeling-crisis/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -187,7 +192,7 @@
   </url>
   <url>
     <loc>https://performalytic.com/blog/schema-compare-guide/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -222,12 +227,12 @@
   </url>
   <url>
     <loc>https://performalytic.com/book-meeting/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://performalytic.com/careers/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -261,19 +266,49 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://performalytic.com/chicago/ai-consulting/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://performalytic.com/chicago/data-analytics-consulting/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://performalytic.com/chicago/data-engineering/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://performalytic.com/chicago/power-bi-consulting/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://performalytic.com/compare/</loc>
     <lastmod>2026-12-01</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://performalytic.com/contact/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://performalytic.com/cookie-policy/</loc>
     <lastmod>2026-12-01</lastmod>
     <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://performalytic.com/data-engineering-devops/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://performalytic.com/data-management-mdm/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://performalytic.com/editorial-policy/</loc>
@@ -317,7 +352,7 @@
   </url>
   <url>
     <loc>https://performalytic.com/knowledge/data-architecture-engineering/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -347,12 +382,32 @@
   </url>
   <url>
     <loc>https://performalytic.com/products/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://performalytic.com/products/data-quality/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://performalytic.com/products/data-reconciliation/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://performalytic.com/products/enterprise-data-modeling/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://performalytic.com/products/master-data-management/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://performalytic.com/products/schema-compare/</loc>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -382,7 +437,7 @@
   </url>
   <url>
     <loc>https://performalytic.com/testimonials/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -391,8 +446,23 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://performalytic.com/tools/data-quality-cost-calculator/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://performalytic.com/tools/data-roi-calculator/</loc>
     <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://performalytic.com/tools/rag-readiness-assessment/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://performalytic.com/tools/reconciliation-checklist/</loc>
+    <lastmod>2026-12-10</lastmod>
     <priority>0.6</priority>
   </url>
 </urlset>

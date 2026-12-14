@@ -29,6 +29,9 @@
 - [Advanced Analytics & AI](https://performalytic.com/advanced-analytics-ai/): Machine learning, generative AI, RAG systems, AI agents, predictive analytics, and responsible AI
 - [BI Integration](https://performalytic.com/bi-integration/): Business intelligence implementation on Power BI, SAP, Snowflake, Databricks, and Microsoft Fabric
 - [Application Development & System Integration](https://performalytic.com/application-development-and-system-integration/): Custom application development, CI/CD automation, and system integration
+- [Data Engineering & DevOps](https://performalytic.com/data-engineering-devops/): Pipelines, database CI/CD, schema change management, observability, and platform cost control
+- [Data Management & MDM](https://performalytic.com/data-management-mdm/): Master data management, entity resolution, data quality, and governance programs
+- [AI Consulting](https://performalytic.com/ai-consulting/): AI strategy, RAG systems, AI agents, evaluation, and AI governance
 
 ### Service capabilities
 
@@ -46,9 +49,16 @@
 - [4DAlert](https://4dalert.com): AI-powered data management platform by Performalytic - automated data reconciliation, data quality and observability, master data management and entity resolution, schema compare, enterprise data modeling and ER diagrams, CI/CD for data, and the Ask4D GenAI assistant. App and product site: https://4dalert.com
 - [4DAlert product overview](https://performalytic.com/products/): Modules, integrations, and use cases on performalytic.com
 - [4DAlert enterprise data modeling and ER diagrams](https://performalytic.com/products/enterprise-data-modeling/): Reverse-engineers live schemas into versioned ER diagrams, maps keys and cardinality, validates referential integrity, and detects model drift across environments.
+- [4DAlert Data Reconciliation](https://performalytic.com/products/data-reconciliation/): Source-to-target comparison, business rules and tolerances, exception workflow, and audit history
+- [4DAlert Data Quality](https://performalytic.com/products/data-quality/): Rules, profiling, freshness and volume checks, anomaly detection, and owner-based scorecards
+- [4DAlert Master Data Management](https://performalytic.com/products/master-data-management/): Domain modeling, matching, survivorship, golden records, hierarchies, and stewardship
+- [4DAlert Schema Compare](https://performalytic.com/products/schema-compare/): Environment diff, drift detection, migration scripts, review gates, and CI/CD integration
 - [Pricing and engagement models](https://performalytic.com/pricing/): How consulting and 4DAlert work is scoped and quoted - fixed scope, time and materials, retainer, and platform subscription
 - [Support](https://performalytic.com/support/): 4DAlert product support channels, consulting contacts, security reporting, and what to include in a request
 - [Data ROI Calculator](https://performalytic.com/tools/data-roi-calculator/): Free interactive tool to estimate savings from better data
+- [Data Reconciliation Checklist](https://performalytic.com/tools/reconciliation-checklist/): A 12-point readiness review for close, migration, and critical data flows
+- [RAG Readiness Assessment](https://performalytic.com/tools/rag-readiness-assessment/): Score data, content, retrieval, evaluation, security, and governance readiness
+- [Cost of Bad Data Calculator](https://performalytic.com/tools/data-quality-cost-calculator/): Estimate annual correction and rework cost from data errors
 
 ### 4DAlert features
 
@@ -105,11 +115,11 @@
 
 ## Blog
 
-- [Data Reconciliation: The Complete Guide for 2026](https://performalytic.com/blog/data-reconciliation-guide/)
-- [Automated Data Reconciliation: The Ultimate Guide](https://performalytic.com/blog/automated-data-reconciliation/)
-- [Enterprise RAG Architecture: A Practical Guide](https://performalytic.com/blog/enterprise-rag-architecture/)
-- [AI Agents in the Enterprise](https://performalytic.com/blog/ai-agents-enterprise/)
-- [Databricks vs Snowflake: Complete Comparison](https://performalytic.com/blog/databricks-vs-snowflake/)
+- [Data Reconciliation Guide: Types, Tools & Checklist](https://performalytic.com/blog/data-reconciliation-guide/)
+- [Automated Data Reconciliation: How It Works (2026)](https://performalytic.com/blog/automated-data-reconciliation/)
+- [Enterprise RAG Architecture: Production Guide (2026)](https://performalytic.com/blog/enterprise-rag-architecture/)
+- [AI Agents in the Enterprise: Architecture & Governance](https://performalytic.com/blog/ai-agents-enterprise/)
+- [Databricks vs Snowflake: 2026 Decision Guide](https://performalytic.com/blog/databricks-vs-snowflake/)
 - [What is Business Intelligence? Complete Guide](https://performalytic.com/blog/what-is-business-intelligence/)
 - [Data Quality Framework: Step-by-Step Guide](https://performalytic.com/blog/data-quality-framework/)
 - [Master Data Management in the AI Era](https://performalytic.com/blog/mdm-ai-era/)
@@ -117,7 +127,7 @@
 - [Data Reconciliation Across Cloud Platforms](https://performalytic.com/blog/cross-cloud-data-reconciliation/)
 - [How AI Is Changing Data Quality](https://performalytic.com/blog/ai-changing-data-quality/)
 - [Building a Responsible AI Framework](https://performalytic.com/blog/responsible-ai-framework/)
-- [The Real Cost of Bad Data](https://performalytic.com/blog/real-cost-of-bad-data/)
+- [The Real Cost of Bad Data: 2026 Calculator](https://performalytic.com/blog/real-cost-of-bad-data/)
 - [Schema Compare Guide](https://performalytic.com/blog/schema-compare-guide/)
 
 - [What Is Master Data Management (MDM)? A Complete Guide](https://performalytic.com/blog/what-is-master-data-management/)
@@ -128,17 +138,17 @@
 - [Data Modeling Crisis: Why Teams Struggle with Semantics](https://performalytic.com/blog/data-modeling-crisis/)
 - [How to Choose the Right Analytics Platform](https://performalytic.com/blog/choose-right-analytics-platform/)
 - [DevOps Best Practices for Data Teams](https://performalytic.com/blog/devops-best-practices/)
-- [Database CI/CD: How to Build a Schema Change Pipeline](https://performalytic.com/blog/database-ci-cd-pipeline/)
+- [Database CI/CD Pipeline: 7 Stages & Tools (2026)](https://performalytic.com/blog/database-ci-cd-pipeline/)
 - [How AI is Transforming Business Intelligence](https://performalytic.com/blog/ai-business-intelligence/)
 - [How to Build a Data-Driven Culture in Your Organization](https://performalytic.com/blog/build-data-driven-culture/)
-- [The Ultimate Guide to Data-Driven Decision Making in 2026](https://performalytic.com/blog/data-driven-decision-making/)
+- [Data-Driven Decision Making: Framework & Examples](https://performalytic.com/blog/data-driven-decision-making/)
 - [5 Signs Your Data Infrastructure Is Holding Your Business Back](https://performalytic.com/blog/signs-data-infrastructure-holding-back/)
 
 - [Agentic AI in Database DevOps: A Practical Guide for 2026](https://performalytic.com/blog/agentic-ai-database-devops/)
 - [12 Schema Compare Tools Compared for 2026](https://performalytic.com/blog/schema-compare-tools/)
 - [Schema Migration Best Practices: Expand, Contract, and Rollback](https://performalytic.com/blog/schema-migration-best-practices/)
-- [What Is Schema Drift? Causes, Detection, and Prevention](https://performalytic.com/blog/schema-drift/)
-- [Database Change Management: The Complete Guide for 2026](https://performalytic.com/blog/database-change-management/)
+- [Schema Drift: Causes, Detection & Prevention (2026)](https://performalytic.com/blog/schema-drift/)
+- [Database Change Management: Process & Tools (2026)](https://performalytic.com/blog/database-change-management/)
 
 ## Authors
 
@@ -157,6 +167,10 @@
 
 - [4DAlert comparisons](https://performalytic.com/compare/): 4DAlert vs legacy MDM, dbt tests, Great Expectations, and in-house builds
 - [Chicago data consulting](https://performalytic.com/chicago/): Chicago HQ, services, industries, and local delivery
+- [Chicago data analytics consulting](https://performalytic.com/chicago/data-analytics-consulting/): BI modernization, data modeling, self-service analytics, and analytics operations
+- [Chicago AI consulting](https://performalytic.com/chicago/ai-consulting/): AI readiness, RAG, agents, evaluation, and governance with local delivery
+- [Chicago Power BI consulting](https://performalytic.com/chicago/power-bi-consulting/): Semantic models, DAX performance, report modernization, and Fabric migration
+- [Chicago data engineering](https://performalytic.com/chicago/data-engineering/): Pipelines, database DevOps, cloud migration, observability, and cost control
 
 ## Case Studies
 
@@ -194,4 +208,4 @@
 
 ---
 
-Last updated: 2026-12-01. This file is a curated summary; the canonical pages linked above are authoritative.
+Last updated: 2026-12-10. This file is a curated summary; the canonical pages linked above are authoritative.
