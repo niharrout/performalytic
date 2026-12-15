@@ -132,16 +132,9 @@ Performalytic serves regulated industries including Industry & Manufacturing, Tr
 - Insights translated into strategic decisions for executives
 - Client-first, results-obsessed, independent, transparent
 
-## Client Testimonials
+## Client Evidence
 
-Performalytic maintains a 4.9/5 average rating from 150+ client reviews.
-
-- "Performalytic transformed our data infrastructure. We went from manual reports to real-time dashboards in weeks." — Sarah Chen, VP of Analytics, Global Retail Corp
-- "Their AI team built a predictive model that reduced our churn by 25%. Incredible ROI." — Michael Rodriguez, CTO, FinServ Holdings
-- "The team's expertise in SAP and cloud migration was exceptional. They delivered on time and under budget." — Dr. Lisa Wang, CIO, MedTech Systems
-- "Their BI integration gave us a single source of truth across 12 departments. Game-changing." — Emily Foster, Director of Data, InsureCo
-- "The 4DAlert platform they built has become essential to our data operations." — Alex Kim, Head of Engineering, TechVenture Inc
-- "From strategy to implementation, they were true partners. Our energy consumption analytics now save us millions." — Robert Chang, VP Operations, PowerGrid Energy
+Named, verifiable client outcomes are published as case studies at https://performalytic.com/case-studies/ — each one documents the starting state, the work performed, and the measured result. We do not publish anonymous or composite testimonials, and we do not quote aggregate star ratings we cannot substantiate.
 
 ## Case Study Highlights
 
@@ -303,7 +296,7 @@ DataOps, CI/CD for data, schema compare, and automated data reconciliation.
 - Technologies: https://performalytic.com/technologies/
 - Industries: https://performalytic.com/industries/
 - Case Studies: https://performalytic.com/case-studies/
-- Testimonials: https://performalytic.com/testimonials/
+- Case studies: https://performalytic.com/case-studies/
 - Blog: https://performalytic.com/blog/
 - Tools: https://performalytic.com/tools/
 - Data Reconciliation Checklist: https://performalytic.com/tools/reconciliation-checklist/
